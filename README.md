@@ -110,33 +110,33 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/11/26/jpg/epic_1b_20261126000830.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/11/26/jpg/epic_1b_20261126072039.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/11/26/jpg/epic_1b_20261126143248.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/11/26/jpg/epic_1b_20261126214457.jpg" alt="Earth, 3 days ago" width="48%" /></a>
+<a href="https://www.star.nesdis.noaa.gov/GOES/fulldisk.php?sat=G19"><img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263340050_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" />
+<img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263340650_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" />
+<img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263341250_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" />
+<img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263341850_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" /></a>
 <br/><br/>
-<b>Earth, 3 days ago</b>
+<b>Earth today</b>
 <br/>
-<sub>Full-disc Earth from DSCOVR, 1.40 million km out. 4 frames from 2026-11-26; the latest is centred on 20°S 156°W.</sub>
+<sub>The Americas from NOAA&#x27;s GOES-19, 35,786 km up. 4 frames, six hours apart; the latest at 18:50 UTC. City lights show on the night side.</sub>
 <br/><br/>
-<sub><i>NASA EPIC aboard DSCOVR, 2026-11-26</i></sub>
+<sub><i>NOAA GOES-19 GeoColor, 2026-11-30</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="https://images-assets.nasa.gov/image/NHQ202606040046/NHQ202606040046~large.jpg" alt="Beyond the Deep Field: Hubble’s Legacy and the Future of Cosmi" width="100%" />
+<img src="https://images-assets.nasa.gov/image/PIA10738/PIA10738~thumb.jpg" alt="Mars Surface near Viking Lander 1 Footpad" width="100%" />
 <br/><br/>
-<b>Beyond the Deep Field: Hubble’s Legacy and the Future of Cosmi</b>
+<b>Mars Surface near Viking Lander 1 Footpad</b>
 <br/>
-<sub>Space Telescope Science Institute (STScI) head of the Hubble Space Telescope mission office Julia Roman-Duval, second from right, speaks about the...</sub>
+<sub>Mars Surface near Viking Lander 1 Footpad</sub>
 <br/><br/>
-<sub><i>NASA Image Library, &quot;hubble deep field&quot;</i></sub>
+<sub><i>NASA Image Library, &quot;mars surface&quot;</i></sub>
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg" alt="APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/">APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud</a></b><br/><br/><sub>NASA, 2026-11-29</sub></td>
+<td width="40%" valign="middle"><a href="https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/"><img src="https://www.nasa.gov/wp-content/uploads/2026/11/55671962568-3431d239e2-o.jpg" alt="Hubble Studies Galaxy Similar to Milky Way" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/">Hubble Studies Galaxy Similar to Milky Way</a></b><br/><br/><sub>NASA, 2026-11-30</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
