@@ -1,4 +1,4 @@
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Shippori+Mincho&weight=700&size=28&duration=2600&pause=900&color=C8102E&center=true&vCenter=true&width=760&height=56&lines=Hi,+I'm+Kartik+Gupta;%E3%82%AB%E3%83%AB%E3%83%86%E3%82%A3%E3%82%AF%E3%83%BB%E3%82%B0%E3%83%97%E3%82%BF%E3%81%A7%E3%81%99;Computer+Engineering+%40+Trinity+College+Dublin;AWS+%C2%B7+Applied+ML+%C2%B7+Mixed+Reality;I+build+things+that+run+on+their+own" alt="Hi, I'm Kartik Gupta" /></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2600&pause=900&color=9ECE6A&center=true&vCenter=true&width=760&height=56&lines=Hi,+I'm+Kartik+Gupta;%E3%82%AB%E3%83%AB%E3%83%86%E3%82%A3%E3%82%AF%E3%83%BB%E3%82%B0%E3%83%97%E3%82%BF%E3%81%A7%E3%81%99;Computer+Engineering+%40+Trinity+College+Dublin;AWS+%C2%B7+Applied+ML+%C2%B7+Mixed+Reality;I+build+things+that+run+on+their+own" alt="Hi, I'm Kartik Gupta" /></p>
 
 ### MAI in Computer Engineering at Trinity College Dublin. I build things that run autonomously and get measured against something real.
 
@@ -91,7 +91,7 @@
 
 <p align="center"><img src="assets/themes/f1/activity.svg" alt="Section banner: activity" width="100%" /></p>
 
-<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=XxAG17xX&hide_border=true&background=F1EADB&stroke=D8CCB4&ring=C8102E&fire=C8102E&currStreakNum=141210&sideNums=141210&currStreakLabel=4A4036&sideLabels=4A4036&dates=6B6157" alt="GitHub streak" /></p>
+<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=XxAG17xX&hide_border=true&background=0C0F14&stroke=3B4261&ring=7AA2F7&fire=FF9E64&currStreakNum=C0CAF5&sideNums=C0CAF5&currStreakLabel=9ECE6A&sideLabels=9ECE6A&dates=7F88A8" alt="GitHub streak" /></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/3d-f1.svg" alt="My contributions as a 3D city" width="100%" /></p>
 
@@ -149,28 +149,28 @@
 <table>
 <tr>
 <td width="25%" valign="top" align="center">
-<a href="https://anilist.co/anime/20623"><img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20623-dUARfggnNDOe.jpg" alt="Parasyte -the maxim-" width="180" height="260" /></a>
+<a href="https://anilist.co/anime/116589"><img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx116589-KawXHB6sApFt.jpg" alt="86 EIGHTY-SIX" width="180" height="260" /></a>
 <br/><sub><b>🎬 ANIME</b></sub>
-<br/><b><a href="https://anilist.co/anime/20623">Parasyte -the maxim-</a></b>
-<br/><sub>⭐ 8.1 · 2014 · 24 eps · Action · Psychological</sub>
+<br/><b><a href="https://anilist.co/anime/116589">86 EIGHTY-SIX</a></b>
+<br/><sub>⭐ 8.3 · 2021 · 11 eps · Action · Mecha</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<a href="https://anilist.co/manga/144957"><img src="https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx144957-h0qIwRwxOEdg.jpg" alt="The World After the Fall" width="180" height="260" /></a>
-<br/><sub><b>📖 MANHWA</b></sub>
-<br/><b><a href="https://anilist.co/manga/144957">The World After the Fall</a></b>
-<br/><sub>⭐ 7.7 · 2022 · Action · Adventure</sub>
+<a href="https://anilist.co/manga/147471"><img src="https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx147471-wuUZLTUi2Zu2.png" alt="Rhodes Island&#x27;s Records of Originium - Blacksteel" width="180" height="260" /></a>
+<br/><sub><b>📖 MANHUA</b></sub>
+<br/><b><a href="https://anilist.co/manga/147471">Rhodes Island&#x27;s Records of Originium -...</a></b>
+<br/><sub>⭐ 7.0 · 2021 · 10 chs · Action · Sci-Fi</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<a href="https://openlibrary.org/works/OL64365W"><img src="https://covers.openlibrary.org/b/id/8231823-L.jpg" alt="Brave New World" width="180" height="260" /></a>
+<a href="https://openlibrary.org/works/OL63073W"><img src="https://covers.openlibrary.org/b/id/463307-L.jpg" alt="The Old Man and the Sea" width="180" height="260" /></a>
 <br/><sub><b>📚 CLASSIC</b></sub>
-<br/><b><a href="https://openlibrary.org/works/OL64365W">Brave New World</a></b>
-<br/><sub>Aldous Huxley · 1932 · ⭐ 8.0</sub>
+<br/><b><a href="https://openlibrary.org/works/OL63073W">The Old Man and the Sea</a></b>
+<br/><sub>Ernest Hemingway · 1952 · ⭐ 7.8</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<a href="assets/daily/quote-2026-11-29.svg"><img src="assets/daily/quote-2026-11-29.svg" alt="“Words are worthless, silence is gold.” — Sunny, Shadow Slave" width="180" height="260" /></a>
+<a href="assets/daily/quote-2026-11-30.svg"><img src="assets/daily/quote-2026-11-30.svg" alt="“Stay hungry. Stay foolish.” — Steve Jobs, Stanford, 2005" width="180" height="260" /></a>
 <br/><sub><b>💬 QUOTE</b></sub>
-<br/><b><a href="assets/daily/quote-2026-11-29.svg">Sunny</a></b>
-<br/><sub>Shadow Slave</sub>
+<br/><b><a href="assets/daily/quote-2026-11-30.svg">Steve Jobs</a></b>
+<br/><sub>Stanford, 2005</sub>
 </td>
 </tr>
 </table>
