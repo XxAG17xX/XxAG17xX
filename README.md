@@ -110,33 +110,33 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://www.star.nesdis.noaa.gov/GOES/fulldisk.php?sat=G19"><img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263340050_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" />
-<img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263340650_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" />
-<img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263341250_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" />
-<img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263341850_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" /></a>
+<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/11/29/jpg/epic_1b_20261129010436.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/11/29/jpg/epic_1b_20261129081645.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/11/29/jpg/epic_1b_20261129152855.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/11/29/jpg/epic_1b_20261129224106.jpg" alt="Earth, 3 days ago" width="48%" /></a>
 <br/><br/>
-<b>Earth today</b>
+<b>Earth, 3 days ago</b>
 <br/>
-<sub>The Americas from NOAA&#x27;s GOES-19, 35,786 km up. 4 frames, six hours apart; the latest at 18:50 UTC. City lights show on the night side.</sub>
+<sub>Full-disc Earth from DSCOVR, 1.39 million km out. 4 frames from 2026-11-29; the latest is centred on 22°S 169°W.</sub>
 <br/><br/>
-<sub><i>NOAA GOES-19 GeoColor, 2026-11-30</i></sub>
+<sub><i>NASA EPIC aboard DSCOVR, 2026-11-29</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="https://images-assets.nasa.gov/image/PIA10738/PIA10738~thumb.jpg" alt="Mars Surface near Viking Lander 1 Footpad" width="100%" />
+<img src="https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001465/GSFC_20171208_Archive_e001465~small.jpg" alt="Planetary Nebula" width="100%" />
 <br/><br/>
-<b>Mars Surface near Viking Lander 1 Footpad</b>
+<b>Planetary Nebula</b>
 <br/>
-<sub>Mars Surface near Viking Lander 1 Footpad</sub>
+<sub>This planetary nebula&#x27;s simple, graceful appearance is thought to be due to perspective: our view from Earth looking straight into what is actually a...</sub>
 <br/><br/>
-<sub><i>NASA Image Library, &quot;mars surface&quot;</i></sub>
+<sub><i>NASA Image Library, &quot;nebula&quot;</i></sub>
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/"><img src="https://www.nasa.gov/wp-content/uploads/2026/11/55671962568-3431d239e2-o.jpg" alt="Hubble Studies Galaxy Similar to Milky Way" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/">Hubble Studies Galaxy Similar to Milky Way</a></b><br/><br/><sub>NASA, 2026-11-30</sub></td>
+<td width="40%" valign="middle"><a href="https://science.nasa.gov/science-research/biological-foundation-model-open-source/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/ai-for-science/iss-7.jpeg" alt="NASA Launches Foundation Model to Support Medical Research" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://science.nasa.gov/science-research/biological-foundation-model-open-source/">NASA Launches Foundation Model to Support Medical Research</a></b><br/><br/><sub>NASA, 2026-12-01</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
