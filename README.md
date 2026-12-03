@@ -110,33 +110,33 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/11/29/jpg/epic_1b_20261129010436.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/11/29/jpg/epic_1b_20261129081645.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/11/29/jpg/epic_1b_20261129152855.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/11/29/jpg/epic_1b_20261129224106.jpg" alt="Earth, 3 days ago" width="48%" /></a>
+<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/11/30/jpg/epic_1b_20261130005515.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/11/30/jpg/epic_1b_20261130080724.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/11/30/jpg/epic_1b_20261130151933.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/11/30/jpg/epic_1b_20261130223143.jpg" alt="Earth, 3 days ago" width="48%" /></a>
 <br/><br/>
 <b>Earth, 3 days ago</b>
 <br/>
-<sub>Full-disc Earth from DSCOVR, 1.39 million km out. 4 frames from 2026-11-29; the latest is centred on 22°S 169°W.</sub>
+<sub>Full-disc Earth from DSCOVR, 1.39 million km out. 4 frames from 2026-11-30; the latest is centred on 22°S 166°W.</sub>
 <br/><br/>
-<sub><i>NASA EPIC aboard DSCOVR, 2026-11-29</i></sub>
+<sub><i>NASA EPIC aboard DSCOVR, 2026-11-30</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001465/GSFC_20171208_Archive_e001465~small.jpg" alt="Planetary Nebula" width="100%" />
+<img src="https://images-assets.nasa.gov/image/PIA04623/PIA04623~small.jpg" alt="Galaxy UGC10445" width="100%" />
 <br/><br/>
-<b>Planetary Nebula</b>
+<b>Galaxy UGC10445</b>
 <br/>
-<sub>This planetary nebula&#x27;s simple, graceful appearance is thought to be due to perspective: our view from Earth looking straight into what is actually a...</sub>
+<sub>This ultraviolet color image of the galaxy UGC10445 was taken by NASA Galaxy Evolution Explorer on June 7 and June 14, 2003. UGC10445 is a spiral...</sub>
 <br/><br/>
-<sub><i>NASA Image Library, &quot;nebula&quot;</i></sub>
+<sub><i>NASA Image Library, &quot;galaxy&quot;</i></sub>
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://science.nasa.gov/science-research/biological-foundation-model-open-source/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/ai-for-science/iss-7.jpeg" alt="NASA Launches Foundation Model to Support Medical Research" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://science.nasa.gov/science-research/biological-foundation-model-open-source/">NASA Launches Foundation Model to Support Medical Research</a></b><br/><br/><sub>NASA, 2026-12-01</sub></td>
+<td width="40%" valign="middle"><a href="https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/dragon_egg.jpg" alt="APOD: 2026 December 3 – The Dragon’s Egg" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/">APOD: 2026 December 3 – The Dragon’s Egg</a></b><br/><br/><sub>NASA, 2026-12-03</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
