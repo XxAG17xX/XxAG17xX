@@ -110,16 +110,16 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/11/30/jpg/epic_1b_20261130005515.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/11/30/jpg/epic_1b_20261130080724.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/11/30/jpg/epic_1b_20261130151933.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/11/30/jpg/epic_1b_20261130223143.jpg" alt="Earth, 3 days ago" width="48%" /></a>
+<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/01/jpg/epic_1b_20261201003633.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/01/jpg/epic_1b_20261201074842.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/01/jpg/epic_1b_20261201150052.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/01/jpg/epic_1b_20261201221302.jpg" alt="Earth, 2 days ago" width="48%" /></a>
 <br/><br/>
-<b>Earth, 3 days ago</b>
+<b>Earth, 2 days ago</b>
 <br/>
-<sub>Full-disc Earth from DSCOVR, 1.39 million km out. 4 frames from 2026-11-30; the latest is centred on 22°S 166°W.</sub>
+<sub>Full-disc Earth from DSCOVR, 1.39 million km out. 4 frames from 2026-12-01; the latest is centred on 23°S 161°W.</sub>
 <br/><br/>
-<sub><i>NASA EPIC aboard DSCOVR, 2026-11-30</i></sub>
+<sub><i>NASA EPIC aboard DSCOVR, 2026-12-01</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
 <img src="https://images-assets.nasa.gov/image/PIA04623/PIA04623~small.jpg" alt="Galaxy UGC10445" width="100%" />
@@ -135,8 +135,8 @@
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/dragon_egg.jpg" alt="APOD: 2026 December 3 – The Dragon’s Egg" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/">APOD: 2026 December 3 – The Dragon’s Egg</a></b><br/><br/><sub>NASA, 2026-12-03</sub></td>
+<td width="40%" valign="middle"><a href="https://europeanspaceflight.com/european-crew-launch-capability-could-require-second-ariane-6-launch-pad/"><img src="https://europeanspaceflight.com/wp-content/uploads/2026/12/European-Crew-Launch-Capability-Could-Require-Second-Ariane-6-Launch-Pad.webp" alt="European Crew Launch Capability Could Require Second Ariane 6 Launch Pad" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://europeanspaceflight.com/european-crew-launch-capability-could-require-second-ariane-6-launch-pad/">European Crew Launch Capability Could Require Second Ariane 6 Launch Pad</a></b><br/><br/><sub>European Spaceflight, 2026-12-03</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
