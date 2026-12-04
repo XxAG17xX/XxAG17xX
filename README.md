@@ -1,4 +1,4 @@
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=400&size=28&duration=2600&pause=900&color=FFB000&center=true&vCenter=true&width=760&height=56&lines=Hi,+I'm+Kartik+Gupta;%E3%82%AB%E3%83%AB%E3%83%86%E3%82%A3%E3%82%AF%E3%83%BB%E3%82%B0%E3%83%97%E3%82%BF%E3%81%A7%E3%81%99;Computer+Engineering+%40+Trinity+College+Dublin;AWS+%C2%B7+Applied+ML+%C2%B7+Mixed+Reality;I+build+things+that+run+on+their+own" alt="Hi, I'm Kartik Gupta" /></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Big+Shoulders+Display&weight=900&size=28&duration=2600&pause=900&color=FF6A00&center=true&vCenter=true&width=760&height=56&lines=Hi,+I'm+Kartik+Gupta;%E3%82%AB%E3%83%AB%E3%83%86%E3%82%A3%E3%82%AF%E3%83%BB%E3%82%B0%E3%83%97%E3%82%BF%E3%81%A7%E3%81%99;Computer+Engineering+%40+Trinity+College+Dublin;AWS+%C2%B7+Applied+ML+%C2%B7+Mixed+Reality;I+build+things+that+run+on+their+own" alt="Hi, I'm Kartik Gupta" /></p>
 
 ### MAI in Computer Engineering at Trinity College Dublin. I build things that run autonomously and get measured against something real.
 
@@ -77,9 +77,9 @@
 </td></tr>
 </table>
 
-<p align="center"><img src="assets/themes/mission/divider.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/themes/hazard/divider.svg" alt="" width="100%" /></p>
 
-<p align="center"><img src="assets/themes/mission/patches.svg" alt="Section banner: patches" width="100%" /></p>
+<p align="center"><img src="assets/themes/hazard/patches.svg" alt="Section banner: patches" width="100%" /></p>
 
 <p align="center">
 <a href="https://www.credly.com/badges/d9677579-c0e7-49e6-8d7a-544ba7a5303a/public_url"><img src="assets/patches/nasa-open-science-101.png" width="132" alt="NASA Open Science 101 mission patch" /></a>
@@ -87,24 +87,24 @@
 <a href="https://github.com/XxAG17xX/techarena-2026"><img src="assets/patches/techarena-2026.svg" width="132" alt="TechArena 2026 patch: third place in the Dublin final, round ranks 14th, 13th, 1st, 2nd" /></a>
 </p>
 
-<p align="center"><img src="assets/themes/mission/divider.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/themes/hazard/divider.svg" alt="" width="100%" /></p>
 
-<p align="center"><img src="assets/themes/mission/activity.svg" alt="Section banner: activity" width="100%" /></p>
+<p align="center"><img src="assets/themes/hazard/activity.svg" alt="Section banner: activity" width="100%" /></p>
 
-<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=XxAG17xX&hide_border=true&background=070604&stroke=3A2A00&ring=FFB000&fire=FF4D2E&currStreakNum=FFB000&sideNums=FFB000&currStreakLabel=FFB000&sideLabels=C98A00&dates=8A5C00" alt="GitHub streak" /></p>
+<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=XxAG17xX&hide_border=true&background=0A0A0A&stroke=FF6A00&ring=FF6A00&fire=E8202A&currStreakNum=F4F1EA&sideNums=F4F1EA&currStreakLabel=FF6A00&sideLabels=FF6A00&dates=B9B4AA" alt="GitHub streak" /></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/3d-mission.svg" alt="My contributions as a 3D city" width="100%" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/3d-hazard.svg" alt="My contributions as a 3D city" width="100%" /></p>
 
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/snake-mission.svg" />
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/snake-hazard.svg" />
 <img src="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/snake-light.svg" alt="Snake eating my contribution graph" width="100%" />
 </picture>
 </p>
 
-<p align="center"><img src="assets/themes/mission/divider.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/themes/hazard/divider.svg" alt="" width="100%" /></p>
 
-<p align="center"><img src="assets/themes/mission/orbit.svg" alt="Section banner: today in the sky" width="100%" /></p>
+<p align="center"><img src="assets/themes/hazard/orbit.svg" alt="Section banner: today in the sky" width="100%" /></p>
 
 <!-- SPACE:START -->
 <table>
@@ -141,41 +141,41 @@
 </table>
 <!-- SPACE:END -->
 
-<p align="center"><img src="assets/themes/mission/divider.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/themes/hazard/divider.svg" alt="" width="100%" /></p>
 
-<p align="center"><img src="assets/themes/mission/picks.svg" alt="Section banner: daily picks" width="100%" /></p>
+<p align="center"><img src="assets/themes/hazard/picks.svg" alt="Section banner: daily picks" width="100%" /></p>
 
 <!-- PICKS:START -->
 <table>
 <tr>
 <td width="25%" valign="top" align="center">
-<a href="https://anilist.co/anime/104276"><img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx104276-SnEowMvesWIE.png" alt="My Hero Academia Season 4" width="180" height="260" /></a>
+<a href="https://anilist.co/anime/199"><img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199-sWefXJvXkDOb.jpg" alt="Spirited Away" width="180" height="260" /></a>
 <br/><sub><b>🎬 ANIME</b></sub>
-<br/><b><a href="https://anilist.co/anime/104276">My Hero Academia Season 4</a></b>
-<br/><sub>⭐ 7.8 · 2019 · 25 eps · Action · Adventure</sub>
+<br/><b><a href="https://anilist.co/anime/199">Spirited Away</a></b>
+<br/><sub>⭐ 8.6 · 2001 · 1 ep · Adventure · Supernatural</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<a href="https://anilist.co/manga/117536"><img src="https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx117536-tnTMgXV1V5KB.jpg" alt="Kill the Hero" width="180" height="260" /></a>
-<br/><sub><b>📖 MANHWA</b></sub>
-<br/><b><a href="https://anilist.co/manga/117536">Kill the Hero</a></b>
-<br/><sub>⭐ 7.3 · 2020 · 153 chs · Action · Adventure</sub>
+<a href="https://anilist.co/manga/145689"><img src="https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx145689-ZP2bQbl6VTZO.png" alt="Stay Low Profile, Sect Chief" width="180" height="260" /></a>
+<br/><sub><b>📖 MANHUA</b></sub>
+<br/><b><a href="https://anilist.co/manga/145689">Stay Low Profile, Sect Chief</a></b>
+<br/><sub>⭐ 7.5 · 2021 · 594 chs · Action</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<a href="https://openlibrary.org/works/OL893414W"><img src="https://covers.openlibrary.org/b/id/11481354-L.jpg" alt="Dune" width="180" height="260" /></a>
-<br/><sub><b>📚 SCI-FI</b></sub>
-<br/><b><a href="https://openlibrary.org/works/OL893414W">Dune</a></b>
-<br/><sub>Frank Herbert · 1965 · ⭐ 8.6</sub>
+<a href="https://openlibrary.org/works/OL24593432W"><img src="https://covers.openlibrary.org/b/id/15143022-L.jpg" alt="Dungeon Crawler Carl" width="180" height="260" /></a>
+<br/><sub><b>📚 FANTASY</b></sub>
+<br/><b><a href="https://openlibrary.org/works/OL24593432W">Dungeon Crawler Carl</a></b>
+<br/><sub>Matt Dinniman · 2020 · ⭐ 9.5</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<a href="assets/daily/quote-2026-12-03.svg"><img src="assets/daily/quote-2026-12-03.svg" alt="“Today is victory over yourself of yesterday.” — Miyamoto Musashi, The Book of Five Rings" width="180" height="260" /></a>
+<a href="assets/daily/quote-2026-12-04.svg"><img src="assets/daily/quote-2026-12-04.svg" alt="“Luck is something you have to make happen yourself.” — Sunny, Shadow Slave" width="180" height="260" /></a>
 <br/><sub><b>💬 QUOTE</b></sub>
-<br/><b><a href="assets/daily/quote-2026-12-03.svg">Miyamoto Musashi</a></b>
-<br/><sub>The Book of Five Rings</sub>
+<br/><b><a href="assets/daily/quote-2026-12-04.svg">Sunny</a></b>
+<br/><sub>Shadow Slave</sub>
 </td>
 </tr>
 </table>
 <!-- PICKS:END -->
 
-<p align="center"><img src="assets/themes/mission/footer.svg" alt="Section banner: end of page" width="100%" /></p>
+<p align="center"><img src="assets/themes/hazard/footer.svg" alt="Section banner: end of page" width="100%" /></p>
 
 <!-- © 2026 Kartik Gupta. All rights reserved; see LICENSE. The SPACE and PICKS blocks are machine-written daily. -->
