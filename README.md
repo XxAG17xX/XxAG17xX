@@ -135,8 +135,8 @@
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg" alt="APOD: 2026 December 4 – Northern Mercury from BepiColombo" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/">APOD: 2026 December 4 – Northern Mercury from BepiColombo</a></b><br/><br/><sub>NASA, 2026-12-04</sub></td>
+<td width="40%" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/Ship-43-to-Masseys-scaled.jpg" alt="Ship 43 set for static fire as Booster 24 preps for KSC" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/">Ship 43 set for static fire as Booster 24 preps for KSC</a></b><br/><br/><sub>NASASpaceflight, 2026-12-04</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
