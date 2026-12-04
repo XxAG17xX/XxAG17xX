@@ -110,33 +110,33 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/01/jpg/epic_1b_20261201003633.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/01/jpg/epic_1b_20261201074842.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/01/jpg/epic_1b_20261201150052.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/01/jpg/epic_1b_20261201221302.jpg" alt="Earth, 2 days ago" width="48%" /></a>
+<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/02/jpg/epic_1b_20261202001752.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/02/jpg/epic_1b_20261202073000.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/02/jpg/epic_1b_20261202144210.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/02/jpg/epic_1b_20261202215419.jpg" alt="Earth, 2 days ago" width="48%" /></a>
 <br/><br/>
 <b>Earth, 2 days ago</b>
 <br/>
-<sub>Full-disc Earth from DSCOVR, 1.39 million km out. 4 frames from 2026-12-01; the latest is centred on 23°S 161°W.</sub>
+<sub>Full-disc Earth from DSCOVR, 1.39 million km out. 4 frames from 2026-12-02; the latest is centred on 23°S 156°W.</sub>
 <br/><br/>
-<sub><i>NASA EPIC aboard DSCOVR, 2026-12-01</i></sub>
+<sub><i>NASA EPIC aboard DSCOVR, 2026-12-02</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="https://images-assets.nasa.gov/image/PIA04623/PIA04623~small.jpg" alt="Galaxy UGC10445" width="100%" />
+<img src="https://images-assets.nasa.gov/image/KSC-20251111-PH-JBS01_0013/KSC-20251111-PH-JBS01_0013~large.jpg" alt="Aurora Borealis at Kennedy Space Center" width="100%" />
 <br/><br/>
-<b>Galaxy UGC10445</b>
+<b>Aurora Borealis at Kennedy Space Center</b>
 <br/>
-<sub>This ultraviolet color image of the galaxy UGC10445 was taken by NASA Galaxy Evolution Explorer on June 7 and June 14, 2003. UGC10445 is a spiral...</sub>
+<sub>The faint glow of an aurora is seen over Launch Complex 39B at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 11, 2025. Auroras are created...</sub>
 <br/><br/>
-<sub><i>NASA Image Library, &quot;galaxy&quot;</i></sub>
+<sub><i>NASA Image Library, &quot;aurora&quot;</i></sub>
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://europeanspaceflight.com/european-crew-launch-capability-could-require-second-ariane-6-launch-pad/"><img src="https://europeanspaceflight.com/wp-content/uploads/2026/12/European-Crew-Launch-Capability-Could-Require-Second-Ariane-6-Launch-Pad.webp" alt="European Crew Launch Capability Could Require Second Ariane 6 Launch Pad" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://europeanspaceflight.com/european-crew-launch-capability-could-require-second-ariane-6-launch-pad/">European Crew Launch Capability Could Require Second Ariane 6 Launch Pad</a></b><br/><br/><sub>European Spaceflight, 2026-12-03</sub></td>
+<td width="40%" valign="middle"><a href="https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg" alt="APOD: 2026 December 4 – Northern Mercury from BepiColombo" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/">APOD: 2026 December 4 – Northern Mercury from BepiColombo</a></b><br/><br/><sub>NASA, 2026-12-04</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
