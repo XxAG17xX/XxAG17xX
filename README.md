@@ -110,33 +110,33 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/02/jpg/epic_1b_20261202001752.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/02/jpg/epic_1b_20261202073000.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/02/jpg/epic_1b_20261202144210.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/02/jpg/epic_1b_20261202215419.jpg" alt="Earth, 2 days ago" width="48%" /></a>
+<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/02/jpg/epic_1b_20261202001752.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/02/jpg/epic_1b_20261202073000.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/02/jpg/epic_1b_20261202144210.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/02/jpg/epic_1b_20261202215419.jpg" alt="Earth, 3 days ago" width="48%" /></a>
 <br/><br/>
-<b>Earth, 2 days ago</b>
+<b>Earth, 3 days ago</b>
 <br/>
 <sub>Full-disc Earth from DSCOVR, 1.39 million km out. 4 frames from 2026-12-02; the latest is centred on 23°S 156°W.</sub>
 <br/><br/>
 <sub><i>NASA EPIC aboard DSCOVR, 2026-12-02</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="https://images-assets.nasa.gov/image/KSC-20251111-PH-JBS01_0013/KSC-20251111-PH-JBS01_0013~large.jpg" alt="Aurora Borealis at Kennedy Space Center" width="100%" />
+<img src="https://images-assets.nasa.gov/image/PIA06423/PIA06423~small.jpg" alt="Bold Saturn" width="100%" />
 <br/><br/>
-<b>Aurora Borealis at Kennedy Space Center</b>
+<b>Bold Saturn</b>
 <br/>
-<sub>The faint glow of an aurora is seen over Launch Complex 39B at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 11, 2025. Auroras are created...</sub>
+<sub>Bold Saturn</sub>
 <br/><br/>
-<sub><i>NASA Image Library, &quot;aurora&quot;</i></sub>
+<sub><i>NASA Image Library, &quot;saturn&quot;</i></sub>
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/Ship-43-to-Masseys-scaled.jpg" alt="Ship 43 set for static fire as Booster 24 preps for KSC" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/">Ship 43 set for static fire as Booster 24 preps for KSC</a></b><br/><br/><sub>NASASpaceflight, 2026-12-04</sub></td>
+<td width="40%" valign="middle"><a href="https://europeanspaceflight.com/esa-to-redirect-e260m-from-existing-programmes-to-fund-new-exploration-projects/"><img src="https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-to-Redirect-260M-Euros-From-Existing-Programmes-to-Fund-New-Exploration-Projects.webp" alt="ESA to Redirect €260M From Existing Programmes to Fund New Exploration Projects" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://europeanspaceflight.com/esa-to-redirect-e260m-from-existing-programmes-to-fund-new-exploration-projects/">ESA to Redirect €260M From Existing Programmes to Fund New Exploration Projects</a></b><br/><br/><sub>European Spaceflight, 2026-12-05</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
