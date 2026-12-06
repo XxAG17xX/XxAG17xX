@@ -1,4 +1,4 @@
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Inter+Tight&weight=900&size=28&duration=2600&pause=900&color=E3000F&center=true&vCenter=true&width=760&height=56&lines=Hi,+I'm+Kartik+Gupta;%E3%82%AB%E3%83%AB%E3%83%86%E3%82%A3%E3%82%AF%E3%83%BB%E3%82%B0%E3%83%97%E3%82%BF%E3%81%A7%E3%81%99;Computer+Engineering+%40+Trinity+College+Dublin;AWS+%C2%B7+Applied+ML+%C2%B7+Mixed+Reality;I+build+things+that+run+on+their+own" alt="Hi, I'm Kartik Gupta" /></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=B612&weight=700&size=28&duration=2600&pause=900&color=00E5FF&center=true&vCenter=true&width=760&height=56&lines=Hi,+I'm+Kartik+Gupta;%E3%82%AB%E3%83%AB%E3%83%86%E3%82%A3%E3%82%AF%E3%83%BB%E3%82%B0%E3%83%97%E3%82%BF%E3%81%A7%E3%81%99;Computer+Engineering+%40+Trinity+College+Dublin;AWS+%C2%B7+Applied+ML+%C2%B7+Mixed+Reality;I+build+things+that+run+on+their+own" alt="Hi, I'm Kartik Gupta" /></p>
 
 ### MAI in Computer Engineering at Trinity College Dublin. I build things that run autonomously and get measured against something real.
 
@@ -77,9 +77,9 @@
 </td></tr>
 </table>
 
-<p align="center"><img src="assets/themes/swiss/divider.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/themes/cockpit/divider.svg" alt="" width="100%" /></p>
 
-<p align="center"><img src="assets/themes/swiss/patches.svg" alt="Section banner: patches" width="100%" /></p>
+<p align="center"><img src="assets/themes/cockpit/patches.svg" alt="Section banner: patches" width="100%" /></p>
 
 <p align="center">
 <a href="https://www.credly.com/badges/d9677579-c0e7-49e6-8d7a-544ba7a5303a/public_url"><img src="assets/patches/nasa-open-science-101.png" width="132" alt="NASA Open Science 101 mission patch" /></a>
@@ -87,24 +87,24 @@
 <a href="https://github.com/XxAG17xX/techarena-2026"><img src="assets/patches/techarena-2026.svg" width="132" alt="TechArena 2026 patch: third place in the Dublin final, round ranks 14th, 13th, 1st, 2nd" /></a>
 </p>
 
-<p align="center"><img src="assets/themes/swiss/divider.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/themes/cockpit/divider.svg" alt="" width="100%" /></p>
 
-<p align="center"><img src="assets/themes/swiss/activity.svg" alt="Section banner: activity" width="100%" /></p>
+<p align="center"><img src="assets/themes/cockpit/activity.svg" alt="Section banner: activity" width="100%" /></p>
 
-<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=XxAG17xX&hide_border=true&background=F2EFE8&stroke=D9D4C8&ring=E3000F&fire=E3000F&currStreakNum=111111&sideNums=111111&currStreakLabel=111111&sideLabels=111111&dates=555555" alt="GitHub streak" /></p>
+<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=XxAG17xX&hide_border=true&background=05070A&stroke=1D2530&ring=00E5FF&fire=FF3DF2&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=36FF8F&sideLabels=36FF8F&dates=9AA4B1" alt="GitHub streak" /></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/3d-swiss.svg" alt="My contributions as a 3D city" width="100%" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/3d-cockpit.svg" alt="My contributions as a 3D city" width="100%" /></p>
 
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/snake-swiss.svg" />
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/snake-cockpit.svg" />
 <img src="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/snake-light.svg" alt="Snake eating my contribution graph" width="100%" />
 </picture>
 </p>
 
-<p align="center"><img src="assets/themes/swiss/divider.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/themes/cockpit/divider.svg" alt="" width="100%" /></p>
 
-<p align="center"><img src="assets/themes/swiss/orbit.svg" alt="Section banner: today in the sky" width="100%" /></p>
+<p align="center"><img src="assets/themes/cockpit/orbit.svg" alt="Section banner: today in the sky" width="100%" /></p>
 
 <!-- SPACE:START -->
 <table>
@@ -141,41 +141,41 @@
 </table>
 <!-- SPACE:END -->
 
-<p align="center"><img src="assets/themes/swiss/divider.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/themes/cockpit/divider.svg" alt="" width="100%" /></p>
 
-<p align="center"><img src="assets/themes/swiss/picks.svg" alt="Section banner: daily picks" width="100%" /></p>
+<p align="center"><img src="assets/themes/cockpit/picks.svg" alt="Section banner: daily picks" width="100%" /></p>
 
 <!-- PICKS:START -->
 <table>
 <tr>
 <td width="25%" valign="top" align="center">
-<a href="https://anilist.co/anime/9253"><img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx9253-tIUXF2gfU8Sg.jpg" alt="Steins;Gate" width="180" height="260" /></a>
+<a href="https://anilist.co/anime/20799"><img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20799-S1eyqBDlx51E.jpg" alt="JoJo&#x27;s Bizarre Adventure: Stardust Crusaders - Battle in Egypt" width="180" height="260" /></a>
 <br/><sub><b>🎬 ANIME</b></sub>
-<br/><b><a href="https://anilist.co/anime/9253">Steins;Gate</a></b>
-<br/><sub>⭐ 8.9 · 2011 · 24 eps · Psychological · Sci-Fi</sub>
+<br/><b><a href="https://anilist.co/anime/20799">JoJo&#x27;s Bizarre Adventure: Stardust...</a></b>
+<br/><sub>⭐ 8.3 · 2015 · 24 eps · Action · Adventure</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<a href="https://anilist.co/manga/34658"><img src="https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b34658-JSKzr7Y4mQ3x.jpg" alt="Fullmetal Alchemist" width="180" height="260" /></a>
-<br/><sub><b>📖 NOVEL</b></sub>
-<br/><b><a href="https://anilist.co/manga/34658">Fullmetal Alchemist</a></b>
-<br/><sub>⭐ 7.9 · 2003 · 35 chs · Action · Adventure</sub>
+<a href="https://anilist.co/manga/85412"><img src="https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx85412-wzZ2QFwbZJED.jpg" alt="Girls&#x27; Last Tour" width="180" height="260" /></a>
+<br/><sub><b>📖 MANGA</b></sub>
+<br/><b><a href="https://anilist.co/manga/85412">Girls&#x27; Last Tour</a></b>
+<br/><sub>⭐ 8.6 · 2014 · 47 chs · Adventure · Sci-Fi</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<a href="https://openlibrary.org/works/OL2707183W"><img src="https://covers.openlibrary.org/b/id/4915230-L.jpg" alt="Assassin&#x27;s Apprentice" width="180" height="260" /></a>
-<br/><sub><b>📚 FANTASY</b></sub>
-<br/><b><a href="https://openlibrary.org/works/OL2707183W">Assassin&#x27;s Apprentice</a></b>
-<br/><sub>Robin Hobb · 1995 · ⭐ 7.8</sub>
+<a href="https://openlibrary.org/works/OL17091839W"><img src="https://covers.openlibrary.org/b/id/11447888-L.jpg" alt="The Martian" width="180" height="260" /></a>
+<br/><sub><b>📚 SCI-FI</b></sub>
+<br/><b><a href="https://openlibrary.org/works/OL17091839W">The Martian</a></b>
+<br/><sub>Andy Weir · 2011 · ⭐ 8.8</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<a href="assets/daily/quote-2026-12-05.svg"><img src="assets/daily/quote-2026-12-05.svg" alt="“You have no enemies. No one has any enemies.” — Thors, Vinland Saga" width="180" height="260" /></a>
+<a href="assets/daily/quote-2026-12-06.svg"><img src="assets/daily/quote-2026-12-06.svg" alt="“I know what I value, and I know what I want.” — Sunny, Shadow Slave" width="180" height="260" /></a>
 <br/><sub><b>💬 QUOTE</b></sub>
-<br/><b><a href="assets/daily/quote-2026-12-05.svg">Thors</a></b>
-<br/><sub>Vinland Saga</sub>
+<br/><b><a href="assets/daily/quote-2026-12-06.svg">Sunny</a></b>
+<br/><sub>Shadow Slave</sub>
 </td>
 </tr>
 </table>
 <!-- PICKS:END -->
 
-<p align="center"><img src="assets/themes/swiss/footer.svg" alt="Section banner: end of page" width="100%" /></p>
+<p align="center"><img src="assets/themes/cockpit/footer.svg" alt="Section banner: end of page" width="100%" /></p>
 
 <!-- © 2026 Kartik Gupta. All rights reserved; see LICENSE. The SPACE and PICKS blocks are machine-written daily. -->
