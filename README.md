@@ -110,33 +110,33 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/03/jpg/epic_1b_20261203000830.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/03/jpg/epic_1b_20261203072040.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/03/jpg/epic_1b_20261203143250.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/03/jpg/epic_1b_20261203214459.jpg" alt="Earth, 2 days ago" width="48%" /></a>
+<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/03/jpg/epic_1b_20261203000830.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/03/jpg/epic_1b_20261203072040.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/03/jpg/epic_1b_20261203143250.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/03/jpg/epic_1b_20261203214459.jpg" alt="Earth, 3 days ago" width="48%" /></a>
 <br/><br/>
-<b>Earth, 2 days ago</b>
+<b>Earth, 3 days ago</b>
 <br/>
 <sub>Full-disc Earth from DSCOVR, 1.39 million km out. 4 frames from 2026-12-03; the latest is centred on 24°S 153°W.</sub>
 <br/><br/>
 <sub><i>NASA EPIC aboard DSCOVR, 2026-12-03</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="https://images-assets.nasa.gov/image/PIA06423/PIA06423~small.jpg" alt="Bold Saturn" width="100%" />
+<img src="https://images-assets.nasa.gov/image/PIA01601/PIA01601~small.jpg" alt="Time Series of Jupiter Aurora" width="100%" />
 <br/><br/>
-<b>Bold Saturn</b>
+<b>Time Series of Jupiter Aurora</b>
 <br/>
-<sub>Bold Saturn</sub>
+<sub>Time Series of Jupiter Aurora</sub>
 <br/><br/>
-<sub><i>NASA Image Library, &quot;saturn&quot;</i></sub>
+<sub><i>NASA Image Library, &quot;jupiter&quot;</i></sub>
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/"><img src="https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL_132_Vertical_pad.jpg" alt="Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/">Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO</a></b><br/><br/><sub>Spaceflight Now, 2026-12-05</sub></td>
+<td width="40%" valign="middle"><a href="https://europeanspaceflight.com/launch-of-dlrs-reusable-rocket-stage-demonstrator-slips-to-may-2027/"><img src="https://europeanspaceflight.com/wp-content/uploads/2026/12/Launch-of-DLRs-Reusable-Rocket-Stage-Demonstrator-Slips-to-May-2027.webp" alt="Launch of DLR’s Reusable Rocket Stage Demonstrator Slips to May 2027" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://europeanspaceflight.com/launch-of-dlrs-reusable-rocket-stage-demonstrator-slips-to-may-2027/">Launch of DLR’s Reusable Rocket Stage Demonstrator Slips to May 2027</a></b><br/><br/><sub>European Spaceflight, 2026-12-06</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
