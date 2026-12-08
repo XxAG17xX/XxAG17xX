@@ -1,4 +1,4 @@
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=700&size=28&duration=2600&pause=900&color=4DA3FF&center=true&vCenter=true&width=760&height=56&lines=Hi,+I'm+Kartik+Gupta;%E3%82%AB%E3%83%AB%E3%83%86%E3%82%A3%E3%82%AF%E3%83%BB%E3%82%B0%E3%83%97%E3%82%BF%E3%81%A7%E3%81%99;Computer+Engineering+%40+Trinity+College+Dublin;AWS+%C2%B7+Applied+ML+%C2%B7+Mixed+Reality;I+build+things+that+run+on+their+own" alt="Hi, I'm Kartik Gupta" /></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=400&size=28&duration=2600&pause=900&color=3DFF9E&center=true&vCenter=true&width=760&height=56&lines=Hi,+I'm+Kartik+Gupta;%E3%82%AB%E3%83%AB%E3%83%86%E3%82%A3%E3%82%AF%E3%83%BB%E3%82%B0%E3%83%97%E3%82%BF%E3%81%A7%E3%81%99;Computer+Engineering+%40+Trinity+College+Dublin;AWS+%C2%B7+Applied+ML+%C2%B7+Mixed+Reality;I+build+things+that+run+on+their+own" alt="Hi, I'm Kartik Gupta" /></p>
 
 ### MAI in Computer Engineering at Trinity College Dublin. I build things that run autonomously and get measured against something real.
 
@@ -77,9 +77,9 @@
 </td></tr>
 </table>
 
-<p align="center"><img src="assets/themes/blueprint/divider.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/themes/sonar/divider.svg" alt="" width="100%" /></p>
 
-<p align="center"><img src="assets/themes/blueprint/patches.svg" alt="Section banner: patches" width="100%" /></p>
+<p align="center"><img src="assets/themes/sonar/patches.svg" alt="Section banner: patches" width="100%" /></p>
 
 <p align="center">
 <a href="https://www.credly.com/badges/d9677579-c0e7-49e6-8d7a-544ba7a5303a/public_url"><img src="assets/patches/nasa-open-science-101.png" width="132" alt="NASA Open Science 101 mission patch" /></a>
@@ -87,24 +87,24 @@
 <a href="https://github.com/XxAG17xX/techarena-2026"><img src="assets/patches/techarena-2026.svg" width="132" alt="TechArena 2026 patch: third place in the Dublin final, round ranks 14th, 13th, 1st, 2nd" /></a>
 </p>
 
-<p align="center"><img src="assets/themes/blueprint/divider.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/themes/sonar/divider.svg" alt="" width="100%" /></p>
 
-<p align="center"><img src="assets/themes/blueprint/activity.svg" alt="Section banner: activity" width="100%" /></p>
+<p align="center"><img src="assets/themes/sonar/activity.svg" alt="Section banner: activity" width="100%" /></p>
 
-<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=XxAG17xX&hide_border=true&background=0B3D78&stroke=EAF4FF&ring=EAF4FF&fire=FFD166&currStreakNum=EAF4FF&sideNums=EAF4FF&currStreakLabel=EAF4FF&sideLabels=EAF4FF&dates=B9D3F0" alt="GitHub streak" /></p>
+<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=XxAG17xX&hide_border=true&background=021614&stroke=0F5C43&ring=3DFF9E&fire=3DFF9E&currStreakNum=D8FFF0&sideNums=D8FFF0&currStreakLabel=3DFF9E&sideLabels=3DFF9E&dates=59C79A" alt="GitHub streak" /></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/3d-blueprint.svg" alt="My contributions as a 3D city" width="100%" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/3d-sonar.svg" alt="My contributions as a 3D city" width="100%" /></p>
 
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/snake-blueprint.svg" />
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/snake-sonar.svg" />
 <img src="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/snake-light.svg" alt="Snake eating my contribution graph" width="100%" />
 </picture>
 </p>
 
-<p align="center"><img src="assets/themes/blueprint/divider.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/themes/sonar/divider.svg" alt="" width="100%" /></p>
 
-<p align="center"><img src="assets/themes/blueprint/orbit.svg" alt="Section banner: today in the sky" width="100%" /></p>
+<p align="center"><img src="assets/themes/sonar/orbit.svg" alt="Section banner: today in the sky" width="100%" /></p>
 
 <!-- SPACE:START -->
 <table>
@@ -141,41 +141,41 @@
 </table>
 <!-- SPACE:END -->
 
-<p align="center"><img src="assets/themes/blueprint/divider.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/themes/sonar/divider.svg" alt="" width="100%" /></p>
 
-<p align="center"><img src="assets/themes/blueprint/picks.svg" alt="Section banner: daily picks" width="100%" /></p>
+<p align="center"><img src="assets/themes/sonar/picks.svg" alt="Section banner: daily picks" width="100%" /></p>
 
 <!-- PICKS:START -->
 <table>
 <tr>
 <td width="25%" valign="top" align="center">
-<a href="https://anilist.co/anime/14719"><img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx14719-VT5dRzTBSZ0w.jpg" alt="JoJo&#x27;s Bizarre Adventure (TV)" width="180" height="260" /></a>
+<a href="https://anilist.co/anime/131573"><img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx131573-rpl82vDEDRm6.jpg" alt="JUJUTSU KAISEN 0" width="180" height="260" /></a>
 <br/><sub><b>🎬 ANIME</b></sub>
-<br/><b><a href="https://anilist.co/anime/14719">JoJo&#x27;s Bizarre Adventure (TV)</a></b>
-<br/><sub>⭐ 7.7 · 2012 · 26 eps · Action · Adventure</sub>
+<br/><b><a href="https://anilist.co/anime/131573">JUJUTSU KAISEN 0</a></b>
+<br/><sub>⭐ 8.3 · 2021 · 1 ep · Action · Supernatural</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<a href="https://anilist.co/manga/130870"><img src="https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx130870-hRlgIlkXBgqb.png" alt="The Frozen Player Returns" width="180" height="260" /></a>
-<br/><sub><b>📖 MANHWA</b></sub>
-<br/><b><a href="https://anilist.co/manga/130870">The Frozen Player Returns</a></b>
-<br/><sub>⭐ 7.4 · 2021 · Action · Adventure</sub>
+<a href="https://anilist.co/manga/177424"><img src="https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx177424-oaFEkD6yeigq.jpg" alt="I Am Invincible: Start From Awing My Empress Wife" width="180" height="260" /></a>
+<br/><sub><b>📖 MANHUA</b></sub>
+<br/><b><a href="https://anilist.co/manga/177424">I Am Invincible: Start From Awing My...</a></b>
+<br/><sub>⭐ 6.8 · 2023 · Action</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<a href="https://openlibrary.org/works/OL27258W"><img src="https://covers.openlibrary.org/b/id/283860-L.jpg" alt="Neuromancer" width="180" height="260" /></a>
-<br/><sub><b>📚 SCI-FI</b></sub>
-<br/><b><a href="https://openlibrary.org/works/OL27258W">Neuromancer</a></b>
-<br/><sub>William Gibson · 1984 · ⭐ 8.1</sub>
+<a href="https://openlibrary.org/works/OL37995496W"><img src="https://covers.openlibrary.org/b/id/15070895-L.jpg" alt="The Stranger" width="180" height="260" /></a>
+<br/><sub><b>📚 CLASSIC</b></sub>
+<br/><b><a href="https://openlibrary.org/works/OL37995496W">The Stranger</a></b>
+<br/><sub>Albert Camus · 1980</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<a href="assets/daily/quote-2026-12-07.svg"><img src="assets/daily/quote-2026-12-07.svg" alt="“I must not fear. Fear is the mind-killer.” — Litany Against Fear, Dune" width="180" height="260" /></a>
+<a href="assets/daily/quote-2026-12-08.svg"><img src="assets/daily/quote-2026-12-08.svg" alt="“There&#x27;s always another secret.” — Kelsier, Mistborn" width="180" height="260" /></a>
 <br/><sub><b>💬 QUOTE</b></sub>
-<br/><b><a href="assets/daily/quote-2026-12-07.svg">Litany Against Fear</a></b>
-<br/><sub>Dune</sub>
+<br/><b><a href="assets/daily/quote-2026-12-08.svg">Kelsier</a></b>
+<br/><sub>Mistborn</sub>
 </td>
 </tr>
 </table>
 <!-- PICKS:END -->
 
-<p align="center"><img src="assets/themes/blueprint/footer.svg" alt="Section banner: end of page" width="100%" /></p>
+<p align="center"><img src="assets/themes/sonar/footer.svg" alt="Section banner: end of page" width="100%" /></p>
 
 <!-- © 2026 Kartik Gupta. All rights reserved; see LICENSE. The SPACE and PICKS blocks are machine-written daily. -->
