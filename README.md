@@ -135,8 +135,8 @@
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/roman-first-images/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/romanfirstimages.jpg" alt="NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://www.nasaspaceflight.com/2026/12/roman-first-images/">NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope</a></b><br/><br/><sub>NASASpaceflight, 2026-12-08</sub></td>
+<td width="40%" valign="middle"><a href="https://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/"><img src="https://www.nasa.gov/wp-content/uploads/2026/12/55689088597-268d47a2b4-o.jpg" alt="Webb’s Near-infrared View Highlights Heavyweight Stars" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/">Webb’s Near-infrared View Highlights Heavyweight Stars</a></b><br/><br/><sub>NASA, 2026-12-08</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
