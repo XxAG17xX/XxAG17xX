@@ -110,33 +110,33 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/03/jpg/epic_1b_20261203000830.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/03/jpg/epic_1b_20261203072040.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/03/jpg/epic_1b_20261203143250.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/03/jpg/epic_1b_20261203214459.jpg" alt="Earth, 3 days ago" width="48%" /></a>
+<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/05/jpg/epic_1b_20261205004554.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/05/jpg/epic_1b_20261205075803.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/05/jpg/epic_1b_20261205151013.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/05/jpg/epic_1b_20261205222222.jpg" alt="Earth, 3 days ago" width="48%" /></a>
 <br/><br/>
 <b>Earth, 3 days ago</b>
 <br/>
-<sub>Full-disc Earth from DSCOVR, 1.39 million km out. 4 frames from 2026-12-03; the latest is centred on 24°S 153°W.</sub>
+<sub>Full-disc Earth from DSCOVR, 1.39 million km out. 4 frames from 2026-12-05; the latest is centred on 25°S 161°W.</sub>
 <br/><br/>
-<sub><i>NASA EPIC aboard DSCOVR, 2026-12-03</i></sub>
+<sub><i>NASA EPIC aboard DSCOVR, 2026-12-05</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="https://images-assets.nasa.gov/image/PIA01601/PIA01601~small.jpg" alt="Time Series of Jupiter Aurora" width="100%" />
+<img src="https://images-assets.nasa.gov/image/hubble-uncovering-the-secrets-of-the-quintuplet-cluster_19779352405_o/hubble-uncovering-the-secrets-of-the-quintuplet-cluster_19779352405_o~small.jpg" alt="Uncovering the secrets of the Quintuplet Cluster" width="100%" />
 <br/><br/>
-<b>Time Series of Jupiter Aurora</b>
+<b>Uncovering the secrets of the Quintuplet Cluster</b>
 <br/>
-<sub>Time Series of Jupiter Aurora</sub>
+<sub>Although this cluster of stars gained its name due to its five brightest stars, it is home to hundreds more. The huge number of massive young stars...</sub>
 <br/><br/>
-<sub><i>NASA Image Library, &quot;jupiter&quot;</i></sub>
+<sub><i>NASA Image Library, &quot;star cluster&quot;</i></sub>
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://europeanspaceflight.com/launch-of-dlrs-reusable-rocket-stage-demonstrator-slips-to-may-2027/"><img src="https://europeanspaceflight.com/wp-content/uploads/2026/12/Launch-of-DLRs-Reusable-Rocket-Stage-Demonstrator-Slips-to-May-2027.webp" alt="Launch of DLR’s Reusable Rocket Stage Demonstrator Slips to May 2027" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://europeanspaceflight.com/launch-of-dlrs-reusable-rocket-stage-demonstrator-slips-to-may-2027/">Launch of DLR’s Reusable Rocket Stage Demonstrator Slips to May 2027</a></b><br/><br/><sub>European Spaceflight, 2026-12-06</sub></td>
+<td width="40%" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/roman-first-images/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/romanfirstimages.jpg" alt="NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://www.nasaspaceflight.com/2026/12/roman-first-images/">NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope</a></b><br/><br/><sub>NASASpaceflight, 2026-12-08</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
