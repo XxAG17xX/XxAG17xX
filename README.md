@@ -110,16 +110,16 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://www.star.nesdis.noaa.gov/GOES/fulldisk.php?sat=G19"><img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263420540_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" />
-<img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263421140_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" />
-<img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263421740_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" />
-<img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263422340_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" /></a>
+<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/07/jpg/epic_1b_20261207005516.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/07/jpg/epic_1b_20261207095527.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/07/jpg/epic_1b_20261207170737.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/07/jpg/epic_1b_20261207223150.jpg" alt="Earth, 2 days ago" width="48%" /></a>
 <br/><br/>
-<b>Earth today</b>
+<b>Earth, 2 days ago</b>
 <br/>
-<sub>The Americas from NOAA&#x27;s GOES-19, 35,786 km up. 4 frames, six hours apart; the latest at 23:40 UTC. City lights show on the night side.</sub>
+<sub>Full-disc Earth from DSCOVR, 1.38 million km out. 4 frames from 2026-12-07; the latest is centred on 25°S 163°W.</sub>
 <br/><br/>
-<sub><i>NOAA GOES-19 GeoColor, 2026-12-08</i></sub>
+<sub><i>NASA EPIC aboard DSCOVR, 2026-12-07</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
 <img src="https://images-assets.nasa.gov/image/MSFC-1701263/MSFC-1701263~medium.jpg" alt="2017 Solar Eclipse Event" width="100%" />
@@ -135,8 +135,8 @@
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://spacepolicyonline.com/news/house-appropriators-introduce-cr-through-march-19-2027/"><img src="https://spacepolicyonline.com/wp-content/uploads/2026/05/tom-cole-May-9-2026-237x300.jpg" alt="House Appropriators Introduce CR Through March 19, 2027" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://spacepolicyonline.com/news/house-appropriators-introduce-cr-through-march-19-2027/">House Appropriators Introduce CR Through March 19, 2027</a></b><br/><br/><sub>SpacePolicyOnline.com, 2026-12-08</sub></td>
+<td width="40%" valign="middle"><a href="https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/"><img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/0c66dd11-7311-4fe6-a5cb-e8162e45c945.jpeg" alt="The catastrophic New Glenn failure appears to have transformed Blue Origin" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/">The catastrophic New Glenn failure appears to have transformed Blue Origin</a></b><br/><br/><sub>Arstechnica, 2026-12-09</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
