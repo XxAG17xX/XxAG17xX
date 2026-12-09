@@ -110,33 +110,33 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/05/jpg/epic_1b_20261205004554.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/05/jpg/epic_1b_20261205075803.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/05/jpg/epic_1b_20261205151013.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/05/jpg/epic_1b_20261205222222.jpg" alt="Earth, 3 days ago" width="48%" /></a>
+<a href="https://www.star.nesdis.noaa.gov/GOES/fulldisk.php?sat=G19"><img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263420540_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" />
+<img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263421140_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" />
+<img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263421740_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" />
+<img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263422340_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" /></a>
 <br/><br/>
-<b>Earth, 3 days ago</b>
+<b>Earth today</b>
 <br/>
-<sub>Full-disc Earth from DSCOVR, 1.39 million km out. 4 frames from 2026-12-05; the latest is centred on 25°S 161°W.</sub>
+<sub>The Americas from NOAA&#x27;s GOES-19, 35,786 km up. 4 frames, six hours apart; the latest at 23:40 UTC. City lights show on the night side.</sub>
 <br/><br/>
-<sub><i>NASA EPIC aboard DSCOVR, 2026-12-05</i></sub>
+<sub><i>NOAA GOES-19 GeoColor, 2026-12-08</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="https://images-assets.nasa.gov/image/hubble-uncovering-the-secrets-of-the-quintuplet-cluster_19779352405_o/hubble-uncovering-the-secrets-of-the-quintuplet-cluster_19779352405_o~small.jpg" alt="Uncovering the secrets of the Quintuplet Cluster" width="100%" />
+<img src="https://images-assets.nasa.gov/image/MSFC-1701263/MSFC-1701263~medium.jpg" alt="2017 Solar Eclipse Event" width="100%" />
 <br/><br/>
-<b>Uncovering the secrets of the Quintuplet Cluster</b>
+<b>2017 Solar Eclipse Event</b>
 <br/>
-<sub>Although this cluster of stars gained its name due to its five brightest stars, it is home to hundreds more. The huge number of massive young stars...</sub>
+<sub>Former Spacelab 1 Mission scientist Rick Chappell views the August 21, 2017 solar eclipse with his wife. Chappell, a former associate director for...</sub>
 <br/><br/>
-<sub><i>NASA Image Library, &quot;star cluster&quot;</i></sub>
+<sub><i>NASA Image Library, &quot;solar eclipse&quot;</i></sub>
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/"><img src="https://www.nasa.gov/wp-content/uploads/2026/12/55689088597-268d47a2b4-o.jpg" alt="Webb’s Near-infrared View Highlights Heavyweight Stars" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/">Webb’s Near-infrared View Highlights Heavyweight Stars</a></b><br/><br/><sub>NASA, 2026-12-08</sub></td>
+<td width="40%" valign="middle"><a href="https://spacepolicyonline.com/news/house-appropriators-introduce-cr-through-march-19-2027/"><img src="https://spacepolicyonline.com/wp-content/uploads/2026/05/tom-cole-May-9-2026-237x300.jpg" alt="House Appropriators Introduce CR Through March 19, 2027" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://spacepolicyonline.com/news/house-appropriators-introduce-cr-through-march-19-2027/">House Appropriators Introduce CR Through March 19, 2027</a></b><br/><br/><sub>SpacePolicyOnline.com, 2026-12-08</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
