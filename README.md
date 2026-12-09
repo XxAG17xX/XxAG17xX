@@ -1,4 +1,4 @@
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=400&size=28&duration=2600&pause=900&color=3DFF9E&center=true&vCenter=true&width=760&height=56&lines=Hi,+I'm+Kartik+Gupta;%E3%82%AB%E3%83%AB%E3%83%86%E3%82%A3%E3%82%AF%E3%83%BB%E3%82%B0%E3%83%97%E3%82%BF%E3%81%A7%E3%81%99;Computer+Engineering+%40+Trinity+College+Dublin;AWS+%C2%B7+Applied+ML+%C2%B7+Mixed+Reality;I+build+things+that+run+on+their+own" alt="Hi, I'm Kartik Gupta" /></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=900&size=28&duration=2600&pause=900&color=C8C8C8&center=true&vCenter=true&width=760&height=56&lines=Hi,+I'm+Kartik+Gupta;%E3%82%AB%E3%83%AB%E3%83%86%E3%82%A3%E3%82%AF%E3%83%BB%E3%82%B0%E3%83%97%E3%82%BF%E3%81%A7%E3%81%99;Computer+Engineering+%40+Trinity+College+Dublin;AWS+%C2%B7+Applied+ML+%C2%B7+Mixed+Reality;I+build+things+that+run+on+their+own" alt="Hi, I'm Kartik Gupta" /></p>
 
 ### MAI in Computer Engineering at Trinity College Dublin. I build things that run autonomously and get measured against something real.
 
@@ -77,9 +77,9 @@
 </td></tr>
 </table>
 
-<p align="center"><img src="assets/themes/sonar/divider.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/themes/noir/divider.svg" alt="" width="100%" /></p>
 
-<p align="center"><img src="assets/themes/sonar/patches.svg" alt="Section banner: patches" width="100%" /></p>
+<p align="center"><img src="assets/themes/noir/patches.svg" alt="Section banner: patches" width="100%" /></p>
 
 <p align="center">
 <a href="https://www.credly.com/badges/d9677579-c0e7-49e6-8d7a-544ba7a5303a/public_url"><img src="assets/patches/nasa-open-science-101.png" width="132" alt="NASA Open Science 101 mission patch" /></a>
@@ -87,24 +87,24 @@
 <a href="https://github.com/XxAG17xX/techarena-2026"><img src="assets/patches/techarena-2026.svg" width="132" alt="TechArena 2026 patch: third place in the Dublin final, round ranks 14th, 13th, 1st, 2nd" /></a>
 </p>
 
-<p align="center"><img src="assets/themes/sonar/divider.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/themes/noir/divider.svg" alt="" width="100%" /></p>
 
-<p align="center"><img src="assets/themes/sonar/activity.svg" alt="Section banner: activity" width="100%" /></p>
+<p align="center"><img src="assets/themes/noir/activity.svg" alt="Section banner: activity" width="100%" /></p>
 
-<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=XxAG17xX&hide_border=true&background=021614&stroke=0F5C43&ring=3DFF9E&fire=3DFF9E&currStreakNum=D8FFF0&sideNums=D8FFF0&currStreakLabel=3DFF9E&sideLabels=3DFF9E&dates=59C79A" alt="GitHub streak" /></p>
+<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=XxAG17xX&hide_border=true&background=0A0A0A&stroke=2A2A2A&ring=F2F2F2&fire=C8102E&currStreakNum=F2F2F2&sideNums=F2F2F2&currStreakLabel=BDBDBD&sideLabels=BDBDBD&dates=8A8A8A" alt="GitHub streak" /></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/3d-sonar.svg" alt="My contributions as a 3D city" width="100%" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/3d-noir.svg" alt="My contributions as a 3D city" width="100%" /></p>
 
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/snake-sonar.svg" />
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/snake-noir.svg" />
 <img src="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/snake-light.svg" alt="Snake eating my contribution graph" width="100%" />
 </picture>
 </p>
 
-<p align="center"><img src="assets/themes/sonar/divider.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/themes/noir/divider.svg" alt="" width="100%" /></p>
 
-<p align="center"><img src="assets/themes/sonar/orbit.svg" alt="Section banner: today in the sky" width="100%" /></p>
+<p align="center"><img src="assets/themes/noir/orbit.svg" alt="Section banner: today in the sky" width="100%" /></p>
 
 <!-- SPACE:START -->
 <table>
@@ -141,41 +141,41 @@
 </table>
 <!-- SPACE:END -->
 
-<p align="center"><img src="assets/themes/sonar/divider.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/themes/noir/divider.svg" alt="" width="100%" /></p>
 
-<p align="center"><img src="assets/themes/sonar/picks.svg" alt="Section banner: daily picks" width="100%" /></p>
+<p align="center"><img src="assets/themes/noir/picks.svg" alt="Section banner: daily picks" width="100%" /></p>
 
 <!-- PICKS:START -->
 <table>
 <tr>
 <td width="25%" valign="top" align="center">
-<a href="https://anilist.co/anime/131573"><img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx131573-rpl82vDEDRm6.jpg" alt="JUJUTSU KAISEN 0" width="180" height="260" /></a>
+<a href="https://anilist.co/anime/145064"><img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx145064-hSNRJM03pvv1.jpg" alt="JUJUTSU KAISEN Season 2" width="180" height="260" /></a>
 <br/><sub><b>🎬 ANIME</b></sub>
-<br/><b><a href="https://anilist.co/anime/131573">JUJUTSU KAISEN 0</a></b>
-<br/><sub>⭐ 8.3 · 2021 · 1 ep · Action · Supernatural</sub>
+<br/><b><a href="https://anilist.co/anime/145064">JUJUTSU KAISEN Season 2</a></b>
+<br/><sub>⭐ 8.6 · 2023 · 23 eps · Action · Supernatural</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<a href="https://anilist.co/manga/177424"><img src="https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx177424-oaFEkD6yeigq.jpg" alt="I Am Invincible: Start From Awing My Empress Wife" width="180" height="260" /></a>
-<br/><sub><b>📖 MANHUA</b></sub>
-<br/><b><a href="https://anilist.co/manga/177424">I Am Invincible: Start From Awing My...</a></b>
-<br/><sub>⭐ 6.8 · 2023 · Action</sub>
+<a href="https://anilist.co/manga/94345"><img src="https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/94345-QCBEiJ4kXIAS.jpg" alt="High School DxD DX" width="180" height="260" /></a>
+<br/><sub><b>📖 NOVEL</b></sub>
+<br/><b><a href="https://anilist.co/manga/94345">High School DxD DX</a></b>
+<br/><sub>⭐ 7.9 · 2015 · Supernatural</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<a href="https://openlibrary.org/works/OL37995496W"><img src="https://covers.openlibrary.org/b/id/15070895-L.jpg" alt="The Stranger" width="180" height="260" /></a>
-<br/><sub><b>📚 CLASSIC</b></sub>
-<br/><b><a href="https://openlibrary.org/works/OL37995496W">The Stranger</a></b>
-<br/><sub>Albert Camus · 1980</sub>
+<a href="https://openlibrary.org/works/OL21745884W"><img src="https://covers.openlibrary.org/b/id/11200092-L.jpg" alt="Project Hail Mary" width="180" height="260" /></a>
+<br/><sub><b>📚 SCI-FI</b></sub>
+<br/><b><a href="https://openlibrary.org/works/OL21745884W">Project Hail Mary</a></b>
+<br/><sub>Andy Weir · 2021 · ⭐ 9.1</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<a href="assets/daily/quote-2026-12-08.svg"><img src="assets/daily/quote-2026-12-08.svg" alt="“There&#x27;s always another secret.” — Kelsier, Mistborn" width="180" height="260" /></a>
+<a href="assets/daily/quote-2026-12-09.svg"><img src="assets/daily/quote-2026-12-09.svg" alt="“All we have to decide is what to do with the time that is given us.” — Gandalf, The Fellowship of the Ring" width="180" height="260" /></a>
 <br/><sub><b>💬 QUOTE</b></sub>
-<br/><b><a href="assets/daily/quote-2026-12-08.svg">Kelsier</a></b>
-<br/><sub>Mistborn</sub>
+<br/><b><a href="assets/daily/quote-2026-12-09.svg">Gandalf</a></b>
+<br/><sub>The Fellowship of the Ring</sub>
 </td>
 </tr>
 </table>
 <!-- PICKS:END -->
 
-<p align="center"><img src="assets/themes/sonar/footer.svg" alt="Section banner: end of page" width="100%" /></p>
+<p align="center"><img src="assets/themes/noir/footer.svg" alt="Section banner: end of page" width="100%" /></p>
 
 <!-- © 2026 Kartik Gupta. All rights reserved; see LICENSE. The SPACE and PICKS blocks are machine-written daily. -->
