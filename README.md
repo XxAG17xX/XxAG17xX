@@ -110,23 +110,23 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/07/jpg/epic_1b_20261207005516.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/07/jpg/epic_1b_20261207095527.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/07/jpg/epic_1b_20261207170737.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/07/jpg/epic_1b_20261207223150.jpg" alt="Earth, 3 days ago" width="48%" /></a>
+<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/08/jpg/epic_1b_20261208003633.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/08/jpg/epic_1b_20261208074842.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/08/jpg/epic_1b_20261208150052.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/08/jpg/epic_1b_20261208202500.jpg" alt="Earth, 2 days ago" width="48%" /></a>
 <br/><br/>
-<b>Earth, 3 days ago</b>
+<b>Earth, 2 days ago</b>
 <br/>
-<sub>Full-disc Earth from DSCOVR, 1.38 million km out. 4 frames from 2026-12-07; the latest is centred on 25°S 163°W.</sub>
+<sub>Full-disc Earth from DSCOVR, 1.38 million km out. 4 frames from 2026-12-08; the latest is centred on 26°S 130°W.</sub>
 <br/><br/>
-<sub><i>NASA EPIC aboard DSCOVR, 2026-12-07</i></sub>
+<sub><i>NASA EPIC aboard DSCOVR, 2026-12-08</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="https://images-assets.nasa.gov/image/52233797698_f69643fde4_o/52233797698_f69643fde4_o~medium.jpg" alt="Frank Rubio in spacewalk training" width="100%" />
+<img src="https://images-assets.nasa.gov/image/iss069e003933/iss069e003933~medium.jpg" alt="UAE astronaut Sultan Alneyadi prepares a spacesuit for a spacewalk" width="100%" />
 <br/><br/>
-<b>Frank Rubio in spacewalk training</b>
+<b>UAE astronaut Sultan Alneyadi prepares a spacesuit for a spacewalk</b>
 <br/>
-<sub>NASA Astronaut Frank Rubio gets help putting on a spacesuit at the Neutral Buoyancy Laboratory at NASA&#x27;s Johnson Space Center in Houston to train for...</sub>
+<sub>iss069e003933 (April 17, 2023) --- UAE (United Arab Emirates) astronaut and Expedition 69 Flight Engineer Sultan Alneyadi prepares an Extravehicular...</sub>
 <br/><br/>
 <sub><i>NASA Image Library, &quot;spacewalk&quot;</i></sub>
 </td>
@@ -135,8 +135,8 @@
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/"><img src="https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL_132_Vertical_pad.jpg" alt="Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/">Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office</a></b><br/><br/><sub>Spaceflight Now, 2026-12-10</sub></td>
+<td width="40%" valign="middle"><a href="https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/"><img src="https://www.nasa.gov/wp-content/uploads/2026/12/iss066e078282medium.jpg" alt="NASA’s Space Station Research Advances Future Moon, Mars Infrastructure" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/">NASA’s Space Station Research Advances Future Moon, Mars Infrastructure</a></b><br/><br/><sub>NASA, 2026-12-10</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
