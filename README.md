@@ -110,33 +110,33 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/07/jpg/epic_1b_20261207005516.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/07/jpg/epic_1b_20261207095527.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/07/jpg/epic_1b_20261207170737.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/07/jpg/epic_1b_20261207223150.jpg" alt="Earth, 2 days ago" width="48%" /></a>
+<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/07/jpg/epic_1b_20261207005516.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/07/jpg/epic_1b_20261207095527.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/07/jpg/epic_1b_20261207170737.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/07/jpg/epic_1b_20261207223150.jpg" alt="Earth, 3 days ago" width="48%" /></a>
 <br/><br/>
-<b>Earth, 2 days ago</b>
+<b>Earth, 3 days ago</b>
 <br/>
 <sub>Full-disc Earth from DSCOVR, 1.38 million km out. 4 frames from 2026-12-07; the latest is centred on 25°S 163°W.</sub>
 <br/><br/>
 <sub><i>NASA EPIC aboard DSCOVR, 2026-12-07</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="https://images-assets.nasa.gov/image/MSFC-1701263/MSFC-1701263~medium.jpg" alt="2017 Solar Eclipse Event" width="100%" />
+<img src="https://images-assets.nasa.gov/image/52233797698_f69643fde4_o/52233797698_f69643fde4_o~medium.jpg" alt="Frank Rubio in spacewalk training" width="100%" />
 <br/><br/>
-<b>2017 Solar Eclipse Event</b>
+<b>Frank Rubio in spacewalk training</b>
 <br/>
-<sub>Former Spacelab 1 Mission scientist Rick Chappell views the August 21, 2017 solar eclipse with his wife. Chappell, a former associate director for...</sub>
+<sub>NASA Astronaut Frank Rubio gets help putting on a spacesuit at the Neutral Buoyancy Laboratory at NASA&#x27;s Johnson Space Center in Houston to train for...</sub>
 <br/><br/>
-<sub><i>NASA Image Library, &quot;solar eclipse&quot;</i></sub>
+<sub><i>NASA Image Library, &quot;spacewalk&quot;</i></sub>
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/"><img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/0c66dd11-7311-4fe6-a5cb-e8162e45c945.jpeg" alt="The catastrophic New Glenn failure appears to have transformed Blue Origin" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/">The catastrophic New Glenn failure appears to have transformed Blue Origin</a></b><br/><br/><sub>Arstechnica, 2026-12-09</sub></td>
+<td width="40%" valign="middle"><a href="https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/"><img src="https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL_132_Vertical_pad.jpg" alt="Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/">Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office</a></b><br/><br/><sub>Spaceflight Now, 2026-12-10</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
