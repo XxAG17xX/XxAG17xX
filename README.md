@@ -110,33 +110,33 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/08/jpg/epic_1b_20261208003633.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/08/jpg/epic_1b_20261208074842.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/08/jpg/epic_1b_20261208150052.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/08/jpg/epic_1b_20261208202500.jpg" alt="Earth, 2 days ago" width="48%" /></a>
+<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/08/jpg/epic_1b_20261208003633.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/08/jpg/epic_1b_20261208074842.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/08/jpg/epic_1b_20261208150052.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/08/jpg/epic_1b_20261208202500.jpg" alt="Earth, 3 days ago" width="48%" /></a>
 <br/><br/>
-<b>Earth, 2 days ago</b>
+<b>Earth, 3 days ago</b>
 <br/>
 <sub>Full-disc Earth from DSCOVR, 1.38 million km out. 4 frames from 2026-12-08; the latest is centred on 26°S 130°W.</sub>
 <br/><br/>
 <sub><i>NASA EPIC aboard DSCOVR, 2026-12-08</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="https://images-assets.nasa.gov/image/iss069e003933/iss069e003933~medium.jpg" alt="UAE astronaut Sultan Alneyadi prepares a spacesuit for a spacewalk" width="100%" />
+<img src="https://images-assets.nasa.gov/image/NHQ202606050003/NHQ202606050003~large.jpg" alt="Beyond the Deep Field: Hubble’s Legacy and the Future of Cosmi" width="100%" />
 <br/><br/>
-<b>UAE astronaut Sultan Alneyadi prepares a spacesuit for a spacewalk</b>
+<b>Beyond the Deep Field: Hubble’s Legacy and the Future of Cosmi</b>
 <br/>
-<sub>iss069e003933 (April 17, 2023) --- UAE (United Arab Emirates) astronaut and Expedition 69 Flight Engineer Sultan Alneyadi prepares an Extravehicular...</sub>
+<sub>NASA’s Goddard Space Flight Center deputy project manager for the Hubble Space Telescope, Jim Jeletic, moderates a panel about “Partnerships Across...</sub>
 <br/><br/>
-<sub><i>NASA Image Library, &quot;spacewalk&quot;</i></sub>
+<sub><i>NASA Image Library, &quot;hubble deep field&quot;</i></sub>
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/"><img src="https://www.nasa.gov/wp-content/uploads/2026/12/iss066e078282medium.jpg" alt="NASA’s Space Station Research Advances Future Moon, Mars Infrastructure" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/">NASA’s Space Station Research Advances Future Moon, Mars Infrastructure</a></b><br/><br/><sub>NASA, 2026-12-10</sub></td>
+<td width="40%" valign="middle"><a href="https://europeanspaceflight.com/leonardo-to-boost-stake-in-italian-rocket-builder-avio-from-18-to-nearly-30/"><img src="https://europeanspaceflight.com/wp-content/uploads/2026/12/Leonardo-to-Boost-Stake-in-Italian-Rocket-Builder-Avio-From-18-to-Nearly-30-Percent.webp" alt="Leonardo to Boost Stake in Italian Rocket Builder Avio From 18% to Nearly 30%" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://europeanspaceflight.com/leonardo-to-boost-stake-in-italian-rocket-builder-avio-from-18-to-nearly-30/">Leonardo to Boost Stake in Italian Rocket Builder Avio From 18% to Nearly 30%</a></b><br/><br/><sub>European Spaceflight, 2026-12-11</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
