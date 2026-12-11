@@ -155,10 +155,10 @@
 <br/><sub>⭐ 8.7 · 2016 · 10 eps · Sports</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<a href="https://anilist.co/manga/165182"><img src="https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx165182-k4Jfk2XMkylP.jpg" alt="Time-Limited Genius Dark Knight" width="180" height="260" /></a>
+<a href="https://anilist.co/manga/124577"><img src="https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx124577-UkF19gsGyBoG.jpg" alt="Return to Player" width="180" height="260" /></a>
 <br/><sub><b>📖 MANHWA</b></sub>
-<br/><b><a href="https://anilist.co/manga/165182">Time-Limited Genius Dark Knight</a></b>
-<br/><sub>⭐ 7.1 · 2023 · Action</sub>
+<br/><b><a href="https://anilist.co/manga/124577">Return to Player</a></b>
+<br/><sub>⭐ 7.2 · 2020 · 250 chs · Action · Adventure</sub>
 </td>
 <td width="25%" valign="top" align="center">
 <a href="https://openlibrary.org/works/OL455327W"><img src="https://covers.openlibrary.org/b/id/8684447-L.jpg" alt="Lord of the Flies" width="180" height="260" /></a>
