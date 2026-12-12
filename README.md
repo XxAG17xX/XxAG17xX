@@ -110,33 +110,33 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/09/jpg/epic_1b_20261209001751.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/09/jpg/epic_1b_20261209020553.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/09/jpg/epic_1b_20261209054158.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/09/jpg/epic_1b_20261209073000.jpg" alt="Earth, 2 days ago" width="48%" /></a>
+<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/09/jpg/epic_1b_20261209001751.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/09/jpg/epic_1b_20261209020553.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/09/jpg/epic_1b_20261209054158.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/09/jpg/epic_1b_20261209073000.jpg" alt="Earth, 3 days ago" width="48%" /></a>
 <br/><br/>
-<b>Earth, 2 days ago</b>
+<b>Earth, 3 days ago</b>
 <br/>
 <sub>Full-disc Earth from DSCOVR, 1.38 million km out. 4 frames from 2026-12-09; the latest is centred on 26°S 64°E.</sub>
 <br/><br/>
 <sub><i>NASA EPIC aboard DSCOVR, 2026-12-09</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="https://images-assets.nasa.gov/image/NHQ202606050003/NHQ202606050003~large.jpg" alt="Beyond the Deep Field: Hubble’s Legacy and the Future of Cosmi" width="100%" />
+<img src="https://images-assets.nasa.gov/image/PIA01018/PIA01018~small.jpg" alt="Mars - Surface Temperature South Polar Region" width="100%" />
 <br/><br/>
-<b>Beyond the Deep Field: Hubble’s Legacy and the Future of Cosmi</b>
+<b>Mars - Surface Temperature South Polar Region</b>
 <br/>
-<sub>NASA’s Goddard Space Flight Center deputy project manager for the Hubble Space Telescope, Jim Jeletic, moderates a panel about “Partnerships Across...</sub>
+<sub>Mars - Surface Temperature South Polar Region</sub>
 <br/><br/>
-<sub><i>NASA Image Library, &quot;hubble deep field&quot;</i></sub>
+<sub><i>NASA Image Library, &quot;mars surface&quot;</i></sub>
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://www.nasa.gov/general/rise-of-rise-nasas-artemis-ii-missions-beloved-zgi-moon-mascot/"><img src="https://images-assets.nasa.gov/image/NHQ202605120023/NHQ202605120023~large.jpg" alt="Rise of “Rise”: NASA’s Artemis II Mission’s Beloved ZGI, Moon Mascot" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://www.nasa.gov/general/rise-of-rise-nasas-artemis-ii-missions-beloved-zgi-moon-mascot/">Rise of “Rise”: NASA’s Artemis II Mission’s Beloved ZGI, Moon Mascot</a></b><br/><br/><sub>NASA, 2026-12-11</sub></td>
+<td width="40%" valign="middle"><a href="https://europeanspaceflight.com/esa-confirms-first-themis-flight-test-will-not-take-place-in-2026/"><img src="https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Confirms-First-Themis-Flight-Test-Will-Not-Take-Place-in-2026.webp" alt="ESA Confirms First Themis Flight Test Will Not Take Place in 2026" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://europeanspaceflight.com/esa-confirms-first-themis-flight-test-will-not-take-place-in-2026/">ESA Confirms First Themis Flight Test Will Not Take Place in 2026</a></b><br/><br/><sub>European Spaceflight, 2026-12-12</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
