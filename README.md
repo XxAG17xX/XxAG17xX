@@ -110,16 +110,16 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/09/jpg/epic_1b_20261209001751.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/09/jpg/epic_1b_20261209020553.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/09/jpg/epic_1b_20261209054158.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/09/jpg/epic_1b_20261209073000.jpg" alt="Earth, 3 days ago" width="48%" /></a>
+<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/10/jpg/epic_1b_20261210000831.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/10/jpg/epic_1b_20261210072040.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/10/jpg/epic_1b_20261210143250.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/10/jpg/epic_1b_20261210214500.jpg" alt="Earth, 2 days ago" width="48%" /></a>
 <br/><br/>
-<b>Earth, 3 days ago</b>
+<b>Earth, 2 days ago</b>
 <br/>
-<sub>Full-disc Earth from DSCOVR, 1.38 million km out. 4 frames from 2026-12-09; the latest is centred on 26°S 64°E.</sub>
+<sub>Full-disc Earth from DSCOVR, 1.38 million km out. 4 frames from 2026-12-10; the latest is centred on 27°S 149°W.</sub>
 <br/><br/>
-<sub><i>NASA EPIC aboard DSCOVR, 2026-12-09</i></sub>
+<sub><i>NASA EPIC aboard DSCOVR, 2026-12-10</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
 <img src="https://images-assets.nasa.gov/image/PIA01018/PIA01018~small.jpg" alt="Mars - Surface Temperature South Polar Region" width="100%" />
