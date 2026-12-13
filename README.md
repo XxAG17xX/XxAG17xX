@@ -1,4 +1,4 @@
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Shippori+Mincho&weight=700&size=28&duration=2600&pause=900&color=C8102E&center=true&vCenter=true&width=760&height=56&lines=Hi,+I'm+Kartik+Gupta;%E3%82%AB%E3%83%AB%E3%83%86%E3%82%A3%E3%82%AF%E3%83%BB%E3%82%B0%E3%83%97%E3%82%BF%E3%81%A7%E3%81%99;Computer+Engineering+%40+Trinity+College+Dublin;AWS+%C2%B7+Applied+ML+%C2%B7+Mixed+Reality;I+build+things+that+run+on+their+own" alt="Hi, I'm Kartik Gupta" /></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2600&pause=900&color=9ECE6A&center=true&vCenter=true&width=760&height=56&lines=Hi,+I'm+Kartik+Gupta;%E3%82%AB%E3%83%AB%E3%83%86%E3%82%A3%E3%82%AF%E3%83%BB%E3%82%B0%E3%83%97%E3%82%BF%E3%81%A7%E3%81%99;Computer+Engineering+%40+Trinity+College+Dublin;AWS+%C2%B7+Applied+ML+%C2%B7+Mixed+Reality;I+build+things+that+run+on+their+own" alt="Hi, I'm Kartik Gupta" /></p>
 
 ### MAI in Computer Engineering at Trinity College Dublin. I build things that run autonomously and get measured against something real.
 
@@ -77,9 +77,9 @@
 </td></tr>
 </table>
 
-<p align="center"><img src="assets/themes/sumi/divider.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/themes/terminal/divider.svg" alt="" width="100%" /></p>
 
-<p align="center"><img src="assets/themes/sumi/patches.svg" alt="Section banner: patches" width="100%" /></p>
+<p align="center"><img src="assets/themes/terminal/patches.svg" alt="Section banner: patches" width="100%" /></p>
 
 <p align="center">
 <a href="https://www.credly.com/badges/d9677579-c0e7-49e6-8d7a-544ba7a5303a/public_url"><img src="assets/patches/nasa-open-science-101.png" width="132" alt="NASA Open Science 101 mission patch" /></a>
@@ -87,24 +87,24 @@
 <a href="https://github.com/XxAG17xX/techarena-2026"><img src="assets/patches/techarena-2026.svg" width="132" alt="TechArena 2026 patch: third place in the Dublin final, round ranks 14th, 13th, 1st, 2nd" /></a>
 </p>
 
-<p align="center"><img src="assets/themes/sumi/divider.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/themes/terminal/divider.svg" alt="" width="100%" /></p>
 
-<p align="center"><img src="assets/themes/sumi/activity.svg" alt="Section banner: activity" width="100%" /></p>
+<p align="center"><img src="assets/themes/terminal/activity.svg" alt="Section banner: activity" width="100%" /></p>
 
-<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=XxAG17xX&hide_border=true&background=F1EADB&stroke=D8CCB4&ring=C8102E&fire=C8102E&currStreakNum=141210&sideNums=141210&currStreakLabel=4A4036&sideLabels=4A4036&dates=6B6157" alt="GitHub streak" /></p>
+<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=XxAG17xX&hide_border=true&background=0C0F14&stroke=3B4261&ring=7AA2F7&fire=FF9E64&currStreakNum=C0CAF5&sideNums=C0CAF5&currStreakLabel=9ECE6A&sideLabels=9ECE6A&dates=7F88A8" alt="GitHub streak" /></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/3d-sumi.svg" alt="My contributions as a 3D city" width="100%" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/3d-terminal.svg" alt="My contributions as a 3D city" width="100%" /></p>
 
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/snake-sumi.svg" />
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/snake-terminal.svg" />
 <img src="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/snake-light.svg" alt="Snake eating my contribution graph" width="100%" />
 </picture>
 </p>
 
-<p align="center"><img src="assets/themes/sumi/divider.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/themes/terminal/divider.svg" alt="" width="100%" /></p>
 
-<p align="center"><img src="assets/themes/sumi/orbit.svg" alt="Section banner: today in the sky" width="100%" /></p>
+<p align="center"><img src="assets/themes/terminal/orbit.svg" alt="Section banner: today in the sky" width="100%" /></p>
 
 <!-- SPACE:START -->
 <table>
@@ -141,41 +141,41 @@
 </table>
 <!-- SPACE:END -->
 
-<p align="center"><img src="assets/themes/sumi/divider.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/themes/terminal/divider.svg" alt="" width="100%" /></p>
 
-<p align="center"><img src="assets/themes/sumi/picks.svg" alt="Section banner: daily picks" width="100%" /></p>
+<p align="center"><img src="assets/themes/terminal/picks.svg" alt="Section banner: daily picks" width="100%" /></p>
 
 <!-- PICKS:START -->
 <table>
 <tr>
 <td width="25%" valign="top" align="center">
-<a href="https://anilist.co/anime/21311"><img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21311-hAXyT8Yoh6G9.jpg" alt="Bungo Stray Dogs" width="180" height="260" /></a>
+<a href="https://anilist.co/anime/20447"><img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20447-EoQXeygHaVCK.jpg" alt="Noragami" width="180" height="260" /></a>
 <br/><sub><b>🎬 ANIME</b></sub>
-<br/><b><a href="https://anilist.co/anime/21311">Bungo Stray Dogs</a></b>
-<br/><sub>⭐ 7.7 · 2016 · 12 eps · Action · Mystery</sub>
+<br/><b><a href="https://anilist.co/anime/20447">Noragami</a></b>
+<br/><sub>⭐ 7.8 · 2014 · 12 eps · Action · Adventure</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<a href="https://anilist.co/manga/189647"><img src="https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx189647-srBbXhZMhZ8b.jpg" alt="God-Tier Assassin: I Am the Shadow" width="180" height="260" /></a>
-<br/><sub><b>📖 MANHUA</b></sub>
-<br/><b><a href="https://anilist.co/manga/189647">God-Tier Assassin: I Am the Shadow</a></b>
-<br/><sub>⭐ 6.9 · 2025 · Action</sub>
+<a href="https://anilist.co/manga/33807"><img src="https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx33807-61dhqFAp23nL.png" alt="The Twelve Kingdoms: Sea of Shadow" width="180" height="260" /></a>
+<br/><sub><b>📖 NOVEL</b></sub>
+<br/><b><a href="https://anilist.co/manga/33807">The Twelve Kingdoms: Sea of Shadow</a></b>
+<br/><sub>⭐ 8.1 · 1992 · 8 chs · Action · Adventure</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<a href="https://openlibrary.org/works/OL19351054W"><img src="https://covers.openlibrary.org/b/id/8463552-L.jpg" alt="The Poppy War" width="180" height="260" /></a>
-<br/><sub><b>📚 FANTASY</b></sub>
-<br/><b><a href="https://openlibrary.org/works/OL19351054W">The Poppy War</a></b>
-<br/><sub>R. F. Kuang · 2018 · ⭐ 7.6</sub>
+<a href="https://openlibrary.org/works/OL872932W"><img src="https://covers.openlibrary.org/b/id/6562535-L.jpg" alt="Siddhartha" width="180" height="260" /></a>
+<br/><sub><b>📚 CLASSIC</b></sub>
+<br/><b><a href="https://openlibrary.org/works/OL872932W">Siddhartha</a></b>
+<br/><sub>Hermann Hesse · 1922 · ⭐ 8.1</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<a href="assets/daily/quote-2026-12-12.svg"><img src="assets/daily/quote-2026-12-12.svg" alt="“The only ones who should kill are those who are prepared to be killed.” — Lelouch vi Britannia, Code Geass" width="180" height="260" /></a>
+<a href="assets/daily/quote-2026-12-13.svg"><img src="assets/daily/quote-2026-12-13.svg" alt="“You should enjoy the little detours to the fullest. Because that&#x27;s where you&#x27;ll find the things more important than what you want.” — Ging Freecss, Hunter x Hunter" width="180" height="260" /></a>
 <br/><sub><b>💬 QUOTE</b></sub>
-<br/><b><a href="assets/daily/quote-2026-12-12.svg">Lelouch vi Britannia</a></b>
-<br/><sub>Code Geass</sub>
+<br/><b><a href="assets/daily/quote-2026-12-13.svg">Ging Freecss</a></b>
+<br/><sub>Hunter x Hunter</sub>
 </td>
 </tr>
 </table>
 <!-- PICKS:END -->
 
-<p align="center"><img src="assets/themes/sumi/footer.svg" alt="Section banner: end of page" width="100%" /></p>
+<p align="center"><img src="assets/themes/terminal/footer.svg" alt="Section banner: end of page" width="100%" /></p>
 
 <!-- © 2026 Kartik Gupta. All rights reserved; see LICENSE. The SPACE and PICKS blocks are machine-written daily. -->
