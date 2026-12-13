@@ -110,25 +110,25 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/10/jpg/epic_1b_20261210000831.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/10/jpg/epic_1b_20261210072040.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/10/jpg/epic_1b_20261210143250.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/10/jpg/epic_1b_20261210214500.jpg" alt="Earth, 2 days ago" width="48%" /></a>
+<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/10/jpg/epic_1b_20261210000831.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/10/jpg/epic_1b_20261210072040.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/10/jpg/epic_1b_20261210143250.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/10/jpg/epic_1b_20261210214500.jpg" alt="Earth, 3 days ago" width="48%" /></a>
 <br/><br/>
-<b>Earth, 2 days ago</b>
+<b>Earth, 3 days ago</b>
 <br/>
 <sub>Full-disc Earth from DSCOVR, 1.38 million km out. 4 frames from 2026-12-10; the latest is centred on 27°S 149°W.</sub>
 <br/><br/>
 <sub><i>NASA EPIC aboard DSCOVR, 2026-12-10</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="https://images-assets.nasa.gov/image/PIA01018/PIA01018~small.jpg" alt="Mars - Surface Temperature South Polar Region" width="100%" />
+<img src="https://images-assets.nasa.gov/image/PIA12833/PIA12833~medium.jpg" alt="Warped Andromeda" width="100%" />
 <br/><br/>
-<b>Mars - Surface Temperature South Polar Region</b>
+<b>Warped Andromeda</b>
 <br/>
-<sub>Mars - Surface Temperature South Polar Region</sub>
+<sub>This image from NASA Wide-field Infrared Survey Explorer highlights the Andromeda galaxy older stellar population in blue. A pronounced warp in the...</sub>
 <br/><br/>
-<sub><i>NASA Image Library, &quot;mars surface&quot;</i></sub>
+<sub><i>NASA Image Library, &quot;andromeda&quot;</i></sub>
 </td>
 </tr>
 </table>
