@@ -110,33 +110,33 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/11/jpg/epic_1b_20261211002712.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/11/jpg/epic_1b_20261211073921.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/11/jpg/epic_1b_20261211145131.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/11/jpg/epic_1b_20261211220339.jpg" alt="Earth, 2 days ago" width="48%" /></a>
+<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/11/jpg/epic_1b_20261211002712.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/11/jpg/epic_1b_20261211073921.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/11/jpg/epic_1b_20261211145131.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/11/jpg/epic_1b_20261211220339.jpg" alt="Earth, 3 days ago" width="48%" /></a>
 <br/><br/>
-<b>Earth, 2 days ago</b>
+<b>Earth, 3 days ago</b>
 <br/>
 <sub>Full-disc Earth from DSCOVR, 1.38 million km out. 4 frames from 2026-12-11; the latest is centred on 27°S 153°W.</sub>
 <br/><br/>
 <sub><i>NASA EPIC aboard DSCOVR, 2026-12-11</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="https://images-assets.nasa.gov/image/PIA12833/PIA12833~medium.jpg" alt="Warped Andromeda" width="100%" />
+<img src="https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001518/GSFC_20171208_Archive_e001518~medium.jpg" alt="Horsehead Nebula" width="100%" />
 <br/><br/>
-<b>Warped Andromeda</b>
+<b>Horsehead Nebula</b>
 <br/>
-<sub>This image from NASA Wide-field Infrared Survey Explorer highlights the Andromeda galaxy older stellar population in blue. A pronounced warp in the...</sub>
+<sub>Image released April 19, 2013. Astronomers have used NASA&#x27;s Hubble Space Telescope to photograph the iconic Horsehead Nebula in a new, infrared light...</sub>
 <br/><br/>
-<sub><i>NASA Image Library, &quot;andromeda&quot;</i></sub>
+<sub><i>NASA Image Library, &quot;nebula&quot;</i></sub>
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"><img src="https://www.nasa.gov/wp-content/uploads/2026/12/nhq202612130004-14b767.jpg?w=2048" alt="Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/">Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year</a></b><br/><br/><sub>NASA, 2026-12-13</sub></td>
+<td width="40%" valign="middle"><a href="https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/"><img src="https://spaceflightnow.com/wp-content/uploads/2026/12/20261213-DSC_2885_20261213-Booster-Offload_JOHN-PISANI-2026-John-Pisani.jpg" alt="SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/">SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing</a></b><br/><br/><sub>Spaceflight Now, 2026-12-14</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
