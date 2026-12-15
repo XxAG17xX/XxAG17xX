@@ -135,8 +135,8 @@
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://spacepolicyonline.com/news/kazakhstan-joins-the-artemis-accords/"><img src="https://spacepolicyonline.com/wp-content/uploads/2026/12/Kazakhstan-Isaacman-Dec-13-26-300x182.jpg" alt="Kazakhstan Joins the Artemis Accords" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://spacepolicyonline.com/news/kazakhstan-joins-the-artemis-accords/">Kazakhstan Joins the Artemis Accords</a></b><br/><br/><sub>SpacePolicyOnline.com, 2026-12-14</sub></td>
+<td width="40%" valign="middle"><a href="https://europeanspaceflight.com/inaugural-flight-of-callisto-reusable-rocket-demonstrator-slips-to-2028/"><img src="https://europeanspaceflight.com/wp-content/uploads/2026/12/Inaugural-Flight-of-Callisto-Reusable-Rocket-Demonstrator-Slips-to-2028.webp" alt="Inaugural Flight of Callisto Reusable Rocket Demonstrator Slips to 2028" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://europeanspaceflight.com/inaugural-flight-of-callisto-reusable-rocket-demonstrator-slips-to-2028/">Inaugural Flight of Callisto Reusable Rocket Demonstrator Slips to 2028</a></b><br/><br/><sub>European Spaceflight, 2026-12-15</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
