@@ -110,33 +110,33 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/11/jpg/epic_1b_20261211002712.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/11/jpg/epic_1b_20261211073921.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/11/jpg/epic_1b_20261211145131.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/11/jpg/epic_1b_20261211220339.jpg" alt="Earth, 3 days ago" width="48%" /></a>
+<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/12/jpg/epic_1b_20261212004554.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/12/jpg/epic_1b_20261212075803.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/12/jpg/epic_1b_20261212151013.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/12/jpg/epic_1b_20261212222223.jpg" alt="Earth, 3 days ago" width="48%" /></a>
 <br/><br/>
 <b>Earth, 3 days ago</b>
 <br/>
-<sub>Full-disc Earth from DSCOVR, 1.38 million km out. 4 frames from 2026-12-11; the latest is centred on 27°S 153°W.</sub>
+<sub>Full-disc Earth from DSCOVR, 1.38 million km out. 4 frames from 2026-12-12; the latest is centred on 27°S 157°W.</sub>
 <br/><br/>
-<sub><i>NASA EPIC aboard DSCOVR, 2026-12-11</i></sub>
+<sub><i>NASA EPIC aboard DSCOVR, 2026-12-12</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001518/GSFC_20171208_Archive_e001518~medium.jpg" alt="Horsehead Nebula" width="100%" />
+<img src="https://images-assets.nasa.gov/image/PIA07900/PIA07900~small.jpg" alt="A Barred Spiral  Galaxy, and the Small Elliptical Companion Galaxy NGC 1097A" width="100%" />
 <br/><br/>
-<b>Horsehead Nebula</b>
+<b>A Barred Spiral  Galaxy, and the Small Elliptical Companion Galaxy NGC 1097A</b>
 <br/>
-<sub>Image released April 19, 2013. Astronomers have used NASA&#x27;s Hubble Space Telescope to photograph the iconic Horsehead Nebula in a new, infrared light...</sub>
+<sub>This ultraviolet image from NASA Galaxy Evolution Explorer shows the interacting pair NGC 1097, a barred spiral galaxy, and the small elliptical...</sub>
 <br/><br/>
-<sub><i>NASA Image Library, &quot;nebula&quot;</i></sub>
+<sub><i>NASA Image Library, &quot;galaxy&quot;</i></sub>
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/"><img src="https://spaceflightnow.com/wp-content/uploads/2026/12/20261213-DSC_2885_20261213-Booster-Offload_JOHN-PISANI-2026-John-Pisani.jpg" alt="SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/">SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing</a></b><br/><br/><sub>Spaceflight Now, 2026-12-14</sub></td>
+<td width="40%" valign="middle"><a href="https://spacepolicyonline.com/news/kazakhstan-joins-the-artemis-accords/"><img src="https://spacepolicyonline.com/wp-content/uploads/2026/12/Kazakhstan-Isaacman-Dec-13-26-300x182.jpg" alt="Kazakhstan Joins the Artemis Accords" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://spacepolicyonline.com/news/kazakhstan-joins-the-artemis-accords/">Kazakhstan Joins the Artemis Accords</a></b><br/><br/><sub>SpacePolicyOnline.com, 2026-12-14</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
