@@ -110,16 +110,16 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/13/jpg/epic_1b_20261213010436.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/13/jpg/epic_1b_20261213081645.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/13/jpg/epic_1b_20261213152855.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/13/jpg/epic_1b_20261213224104.jpg" alt="Earth, 3 days ago" width="48%" /></a>
+<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/14/jpg/epic_1b_20261214005516.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/14/jpg/epic_1b_20261214072523.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/14/jpg/epic_1b_20261214160532.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/14/jpg/epic_1b_20261214223540.jpg" alt="Earth, 2 days ago" width="48%" /></a>
 <br/><br/>
-<b>Earth, 3 days ago</b>
+<b>Earth, 2 days ago</b>
 <br/>
-<sub>Full-disc Earth from DSCOVR, 1.38 million km out. 4 frames from 2026-12-13; the latest is centred on 28°S 161°W.</sub>
+<sub>Full-disc Earth from DSCOVR, 1.38 million km out. 4 frames from 2026-12-14; the latest is centred on 28°S 159°W.</sub>
 <br/><br/>
-<sub><i>NASA EPIC aboard DSCOVR, 2026-12-13</i></sub>
+<sub><i>NASA EPIC aboard DSCOVR, 2026-12-14</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
 <img src="https://images-assets.nasa.gov/image/PIA11832/PIA11832~thumb.jpg" alt="Ultraviolet Aurora Movie" width="100%" />
@@ -135,8 +135,8 @@
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://europeanspaceflight.com/is-spains-e220m-alcaraz-testing-and-launch-facility-more-ambition-than-reality/"><img src="https://europeanspaceflight.com/wp-content/uploads/2026/12/Is-Spains-220M-Euro-Alcaraz-Testing-and-Launch-Facility-More-Ambition-than-Reality.webp" alt="Is Spain’s €220M Alcaraz Testing and Launch Facility More Ambition than Reality?" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://europeanspaceflight.com/is-spains-e220m-alcaraz-testing-and-launch-facility-more-ambition-than-reality/">Is Spain’s €220M Alcaraz Testing and Launch Facility More Ambition than Reality?</a></b><br/><br/><sub>European Spaceflight, 2026-12-16</sub></td>
+<td width="40%" valign="middle"><a href="https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/"><img src="https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png" alt="OSIRIS-APEX Sees Earth from a Distance" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/">OSIRIS-APEX Sees Earth from a Distance</a></b><br/><br/><sub>NASA, 2026-12-16</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
