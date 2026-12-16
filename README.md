@@ -135,8 +135,8 @@
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/"><img src="https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png" alt="OSIRIS-APEX Sees Earth from a Distance" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/">OSIRIS-APEX Sees Earth from a Distance</a></b><br/><br/><sub>NASA, 2026-12-16</sub></td>
+<td width="40%" valign="middle"><a href="https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/"><img src="https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/AIRBUS_Blue.png?fit=1024%2C1024&ssl=1" alt="MVPCU: The Game-Changing Centralized Power Conditioning Unit" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/">MVPCU: The Game-Changing Centralized Power Conditioning Unit</a></b><br/><br/><sub>SpaceNews, 2026-12-16</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
