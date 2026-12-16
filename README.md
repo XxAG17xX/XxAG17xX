@@ -135,8 +135,8 @@
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/"><img src="https://spacepolicyonline.com/wp-content/uploads/2026/12/ESA-IMM26-press-release-300x166.jpg" alt="ESA Makes “Historic Decision” For Future Spaceflight" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/">ESA Makes “Historic Decision” For Future Spaceflight</a></b><br/><br/><sub>SpacePolicyOnline.com, 2026-12-16</sub></td>
+<td width="40%" valign="middle"><a href="https://europeanspaceflight.com/is-spains-e220m-alcaraz-testing-and-launch-facility-more-ambition-than-reality/"><img src="https://europeanspaceflight.com/wp-content/uploads/2026/12/Is-Spains-220M-Euro-Alcaraz-Testing-and-Launch-Facility-More-Ambition-than-Reality.webp" alt="Is Spain’s €220M Alcaraz Testing and Launch Facility More Ambition than Reality?" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://europeanspaceflight.com/is-spains-e220m-alcaraz-testing-and-launch-facility-more-ambition-than-reality/">Is Spain’s €220M Alcaraz Testing and Launch Facility More Ambition than Reality?</a></b><br/><br/><sub>European Spaceflight, 2026-12-16</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
