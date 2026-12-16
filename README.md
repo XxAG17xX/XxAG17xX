@@ -110,33 +110,33 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/12/jpg/epic_1b_20261212004554.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/12/jpg/epic_1b_20261212075803.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/12/jpg/epic_1b_20261212151013.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/12/jpg/epic_1b_20261212222223.jpg" alt="Earth, 3 days ago" width="48%" /></a>
+<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/13/jpg/epic_1b_20261213010436.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/13/jpg/epic_1b_20261213081645.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/13/jpg/epic_1b_20261213152855.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/13/jpg/epic_1b_20261213224104.jpg" alt="Earth, 3 days ago" width="48%" /></a>
 <br/><br/>
 <b>Earth, 3 days ago</b>
 <br/>
-<sub>Full-disc Earth from DSCOVR, 1.38 million km out. 4 frames from 2026-12-12; the latest is centred on 27°S 157°W.</sub>
+<sub>Full-disc Earth from DSCOVR, 1.38 million km out. 4 frames from 2026-12-13; the latest is centred on 28°S 161°W.</sub>
 <br/><br/>
-<sub><i>NASA EPIC aboard DSCOVR, 2026-12-12</i></sub>
+<sub><i>NASA EPIC aboard DSCOVR, 2026-12-13</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="https://images-assets.nasa.gov/image/PIA07900/PIA07900~small.jpg" alt="A Barred Spiral  Galaxy, and the Small Elliptical Companion Galaxy NGC 1097A" width="100%" />
+<img src="https://images-assets.nasa.gov/image/PIA11832/PIA11832~thumb.jpg" alt="Ultraviolet Aurora Movie" width="100%" />
 <br/><br/>
-<b>A Barred Spiral  Galaxy, and the Small Elliptical Companion Galaxy NGC 1097A</b>
+<b>Ultraviolet Aurora Movie</b>
 <br/>
-<sub>This ultraviolet image from NASA Galaxy Evolution Explorer shows the interacting pair NGC 1097, a barred spiral galaxy, and the small elliptical...</sub>
+<sub>Ultraviolet Aurora Movie</sub>
 <br/><br/>
-<sub><i>NASA Image Library, &quot;galaxy&quot;</i></sub>
+<sub><i>NASA Image Library, &quot;aurora&quot;</i></sub>
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://europeanspaceflight.com/inaugural-flight-of-callisto-reusable-rocket-demonstrator-slips-to-2028/"><img src="https://europeanspaceflight.com/wp-content/uploads/2026/12/Inaugural-Flight-of-Callisto-Reusable-Rocket-Demonstrator-Slips-to-2028.webp" alt="Inaugural Flight of Callisto Reusable Rocket Demonstrator Slips to 2028" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://europeanspaceflight.com/inaugural-flight-of-callisto-reusable-rocket-demonstrator-slips-to-2028/">Inaugural Flight of Callisto Reusable Rocket Demonstrator Slips to 2028</a></b><br/><br/><sub>European Spaceflight, 2026-12-15</sub></td>
+<td width="40%" valign="middle"><a href="https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/"><img src="https://spacepolicyonline.com/wp-content/uploads/2026/12/ESA-IMM26-press-release-300x166.jpg" alt="ESA Makes “Historic Decision” For Future Spaceflight" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/">ESA Makes “Historic Decision” For Future Spaceflight</a></b><br/><br/><sub>SpacePolicyOnline.com, 2026-12-16</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
