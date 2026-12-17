@@ -110,33 +110,33 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/14/jpg/epic_1b_20261214005516.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/14/jpg/epic_1b_20261214072523.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/14/jpg/epic_1b_20261214160532.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/14/jpg/epic_1b_20261214223540.jpg" alt="Earth, 2 days ago" width="48%" /></a>
+<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/15/jpg/epic_1b_20261215003634.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/15/jpg/epic_1b_20261215070640.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/15/jpg/epic_1b_20261215154651.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/15/jpg/epic_1b_20261215221658.jpg" alt="Earth, 2 days ago" width="48%" /></a>
 <br/><br/>
 <b>Earth, 2 days ago</b>
 <br/>
-<sub>Full-disc Earth from DSCOVR, 1.38 million km out. 4 frames from 2026-12-14; the latest is centred on 28°S 159°W.</sub>
+<sub>Full-disc Earth from DSCOVR, 1.38 million km out. 4 frames from 2026-12-15; the latest is centred on 28°S 154°W.</sub>
 <br/><br/>
-<sub><i>NASA EPIC aboard DSCOVR, 2026-12-14</i></sub>
+<sub><i>NASA EPIC aboard DSCOVR, 2026-12-15</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="https://images-assets.nasa.gov/image/PIA11832/PIA11832~thumb.jpg" alt="Ultraviolet Aurora Movie" width="100%" />
+<img src="https://images-assets.nasa.gov/image/PIA06610/PIA06610~small.jpg" alt="Saturn at a Tilt" width="100%" />
 <br/><br/>
-<b>Ultraviolet Aurora Movie</b>
+<b>Saturn at a Tilt</b>
 <br/>
-<sub>Ultraviolet Aurora Movie</sub>
+<sub>Saturn at a Tilt</sub>
 <br/><br/>
-<sub><i>NASA Image Library, &quot;aurora&quot;</i></sub>
+<sub><i>NASA Image Library, &quot;saturn&quot;</i></sub>
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/"><img src="https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/AIRBUS_Blue.png?fit=1024%2C1024&ssl=1" alt="MVPCU: The Game-Changing Centralized Power Conditioning Unit" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/">MVPCU: The Game-Changing Centralized Power Conditioning Unit</a></b><br/><br/><sub>SpaceNews, 2026-12-16</sub></td>
+<td width="40%" valign="middle"><a href="https://europeanspaceflight.com/italian-regulator-suspends-review-of-iceyes-e2-billion-avio-takeover-bid/"><img src="https://europeanspaceflight.com/wp-content/uploads/2026/12/Italian-Regulator-Temporarily-Suspends-Review-of-ICEYEs-2-Billion-Euros-Avio-Takeover-Bid.webp" alt="Italian Regulator Suspends Review of ICEYE’s €2 Billion Avio Takeover Bid" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://europeanspaceflight.com/italian-regulator-suspends-review-of-iceyes-e2-billion-avio-takeover-bid/">Italian Regulator Suspends Review of ICEYE’s €2 Billion Avio Takeover Bid</a></b><br/><br/><sub>European Spaceflight, 2026-12-17</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
