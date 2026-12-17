@@ -135,8 +135,8 @@
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://europeanspaceflight.com/italian-regulator-suspends-review-of-iceyes-e2-billion-avio-takeover-bid/"><img src="https://europeanspaceflight.com/wp-content/uploads/2026/12/Italian-Regulator-Temporarily-Suspends-Review-of-ICEYEs-2-Billion-Euros-Avio-Takeover-Bid.webp" alt="Italian Regulator Suspends Review of ICEYE’s €2 Billion Avio Takeover Bid" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://europeanspaceflight.com/italian-regulator-suspends-review-of-iceyes-e2-billion-avio-takeover-bid/">Italian Regulator Suspends Review of ICEYE’s €2 Billion Avio Takeover Bid</a></b><br/><br/><sub>European Spaceflight, 2026-12-17</sub></td>
+<td width="40%" valign="middle"><a href="https://www.nasa.gov/image-article/northern-coalsack-nebula/"><img src="https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg" alt="Northern Coalsack Nebula" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://www.nasa.gov/image-article/northern-coalsack-nebula/">Northern Coalsack Nebula</a></b><br/><br/><sub>NASA, 2026-12-17</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
