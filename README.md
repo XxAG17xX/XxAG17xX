@@ -135,8 +135,8 @@
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/"><img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large.jpg" alt="Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/">Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?</a></b><br/><br/><sub>Arstechnica, 2026-12-18</sub></td>
+<td width="40%" valign="middle"><a href="https://www.nasa.gov/image-article/space-station-festivities/"><img src="https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg" alt="Space Station Festivities" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://www.nasa.gov/image-article/space-station-festivities/">Space Station Festivities</a></b><br/><br/><sub>NASA, 2026-12-18</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
