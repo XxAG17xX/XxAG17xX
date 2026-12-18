@@ -110,33 +110,33 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/15/jpg/epic_1b_20261215003634.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/15/jpg/epic_1b_20261215070640.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/15/jpg/epic_1b_20261215154651.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/15/jpg/epic_1b_20261215221658.jpg" alt="Earth, 2 days ago" width="48%" /></a>
+<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/15/jpg/epic_1b_20261215003634.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/15/jpg/epic_1b_20261215070640.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/15/jpg/epic_1b_20261215154651.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/15/jpg/epic_1b_20261215221658.jpg" alt="Earth, 3 days ago" width="48%" /></a>
 <br/><br/>
-<b>Earth, 2 days ago</b>
+<b>Earth, 3 days ago</b>
 <br/>
 <sub>Full-disc Earth from DSCOVR, 1.38 million km out. 4 frames from 2026-12-15; the latest is centred on 28°S 154°W.</sub>
 <br/><br/>
 <sub><i>NASA EPIC aboard DSCOVR, 2026-12-15</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="https://images-assets.nasa.gov/image/PIA06610/PIA06610~small.jpg" alt="Saturn at a Tilt" width="100%" />
+<img src="https://images-assets.nasa.gov/image/PIA04433/PIA04433~small.jpg" alt="Jupiter Torus Diagram" width="100%" />
 <br/><br/>
-<b>Saturn at a Tilt</b>
+<b>Jupiter Torus Diagram</b>
 <br/>
-<sub>Saturn at a Tilt</sub>
+<sub>Jupiter Torus Diagram</sub>
 <br/><br/>
-<sub><i>NASA Image Library, &quot;saturn&quot;</i></sub>
+<sub><i>NASA Image Library, &quot;jupiter&quot;</i></sub>
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://www.nasa.gov/image-article/northern-coalsack-nebula/"><img src="https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg" alt="Northern Coalsack Nebula" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://www.nasa.gov/image-article/northern-coalsack-nebula/">Northern Coalsack Nebula</a></b><br/><br/><sub>NASA, 2026-12-17</sub></td>
+<td width="40%" valign="middle"><a href="https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/"><img src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large.jpg" alt="Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/">Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?</a></b><br/><br/><sub>Arstechnica, 2026-12-18</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
