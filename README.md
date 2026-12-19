@@ -110,33 +110,33 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/15/jpg/epic_1b_20261215003634.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/15/jpg/epic_1b_20261215070640.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/15/jpg/epic_1b_20261215154651.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/15/jpg/epic_1b_20261215221658.jpg" alt="Earth, 3 days ago" width="48%" /></a>
+<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/17/jpg/epic_1b_20261217000831.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/17/jpg/epic_1b_20261217063838.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/17/jpg/epic_1b_20261217151848.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/17/jpg/epic_1b_20261217214856.jpg" alt="Earth, 2 days ago" width="48%" /></a>
 <br/><br/>
-<b>Earth, 3 days ago</b>
+<b>Earth, 2 days ago</b>
 <br/>
-<sub>Full-disc Earth from DSCOVR, 1.38 million km out. 4 frames from 2026-12-15; the latest is centred on 28°S 154°W.</sub>
+<sub>Full-disc Earth from DSCOVR, 1.38 million km out. 4 frames from 2026-12-17; the latest is centred on 29°S 145°W.</sub>
 <br/><br/>
-<sub><i>NASA EPIC aboard DSCOVR, 2026-12-15</i></sub>
+<sub><i>NASA EPIC aboard DSCOVR, 2026-12-17</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="https://images-assets.nasa.gov/image/PIA04433/PIA04433~small.jpg" alt="Jupiter Torus Diagram" width="100%" />
+<img src="https://images-assets.nasa.gov/image/PIA17842/PIA17842~small.jpg" alt="The Case of Missing Iron in Cassiopeia A" width="100%" />
 <br/><br/>
-<b>Jupiter Torus Diagram</b>
+<b>The Case of Missing Iron in Cassiopeia A</b>
 <br/>
-<sub>Jupiter Torus Diagram</sub>
+<sub>When astronomers first looked at images of a supernova remnant called Cassiopeia A, captured by NASA NuSTAR. The mystery of Cassiopeia A Cas A, a...</sub>
 <br/><br/>
-<sub><i>NASA Image Library, &quot;jupiter&quot;</i></sub>
+<sub><i>NASA Image Library, &quot;supernova remnant&quot;</i></sub>
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://www.nasa.gov/image-article/space-station-festivities/"><img src="https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg" alt="Space Station Festivities" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://www.nasa.gov/image-article/space-station-festivities/">Space Station Festivities</a></b><br/><br/><sub>NASA, 2026-12-18</sub></td>
+<td width="40%" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/b23-pad2-b24-lead.jpg" alt="Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/">Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A</a></b><br/><br/><sub>NASASpaceflight, 2026-12-19</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
