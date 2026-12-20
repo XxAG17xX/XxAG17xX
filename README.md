@@ -135,8 +135,8 @@
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg" alt="APOD: 2026 December 20 – Solstice: A Year of California Sunsets" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/">APOD: 2026 December 20 – Solstice: A Year of California Sunsets</a></b><br/><br/><sub>NASA, 2026-12-20</sub></td>
+<td width="40%" valign="middle"><a href="https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-20-31-2026/"><img src="https://spacepolicyonline.com/wp-content/uploads/2019/12/happy-holidays-penguin-300x234.png" alt="What’s Happening in Space Policy December 20-31, 2026" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-20-31-2026/">What’s Happening in Space Policy December 20-31, 2026</a></b><br/><br/><sub>SpacePolicyOnline.com, 2026-12-20</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
