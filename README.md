@@ -135,8 +135,8 @@
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://europeanspaceflight.com/esa-to-launch-european-crew-capsule-call-as-early-as-february-2027/"><img src="https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-to-Launch-European-Crew-Capsule-Call-as-Early-as-February-2027.webp" alt="ESA to Launch European Crew Capsule Call as Early as February 2027" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://europeanspaceflight.com/esa-to-launch-european-crew-capsule-call-as-early-as-february-2027/">ESA to Launch European Crew Capsule Call as Early as February 2027</a></b><br/><br/><sub>European Spaceflight, 2026-12-21</sub></td>
+<td width="40%" valign="middle"><a href="https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/"><img src="https://www.nasa.gov/wp-content/uploads/2026/12/original-bd5248a0-b286-4945-b85d-57d5fce5cb6e.jpeg" alt="NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/">NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers</a></b><br/><br/><sub>NASA, 2026-12-21</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
