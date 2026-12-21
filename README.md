@@ -110,33 +110,33 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/18/jpg/epic_1b_20261218002713.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/18/jpg/epic_1b_20261218065719.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/18/jpg/epic_1b_20261218153729.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/18/jpg/epic_1b_20261218220736.jpg" alt="Earth, 2 days ago" width="48%" /></a>
+<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/19/jpg/epic_1b_20261219004555.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/19/jpg/epic_1b_20261219071601.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/19/jpg/epic_1b_20261219155612.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/19/jpg/epic_1b_20261219222619.jpg" alt="Earth, 2 days ago" width="48%" /></a>
 <br/><br/>
 <b>Earth, 2 days ago</b>
 <br/>
-<sub>Full-disc Earth from DSCOVR, 1.38 million km out. 4 frames from 2026-12-18; the latest is centred on 29°S 149°W.</sub>
+<sub>Full-disc Earth from DSCOVR, 1.38 million km out. 4 frames from 2026-12-19; the latest is centred on 29°S 153°W.</sub>
 <br/><br/>
-<sub><i>NASA EPIC aboard DSCOVR, 2026-12-18</i></sub>
+<sub><i>NASA EPIC aboard DSCOVR, 2026-12-19</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000191/GSFC_20171208_Archive_e000191~medium.jpg" alt="Hubble Admires a Youthful Globular Star Cluster" width="100%" />
+<img src="https://images-assets.nasa.gov/image/MAF_20240408_NOLAeclipse01/MAF_20240408_NOLAeclipse01~medium.jpg" alt="Partial Solar Eclipse in New Orleans" width="100%" />
 <br/><br/>
-<b>Hubble Admires a Youthful Globular Star Cluster</b>
+<b>Partial Solar Eclipse in New Orleans</b>
 <br/>
-<sub>Hubble sees an unusal global cluster that is enriching the interstellar medium with metals Globular clusters offer some of the most spectacular...</sub>
+<sub>Under mostly overcast skies, the Moon passes in front of the Sun as a partial solar eclipse approaches 85% in New Orleans, home of NASA’s Michoud...</sub>
 <br/><br/>
-<sub><i>NASA Image Library, &quot;star cluster&quot;</i></sub>
+<sub><i>NASA Image Library, &quot;solar eclipse&quot;</i></sub>
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-20-31-2026/"><img src="https://spacepolicyonline.com/wp-content/uploads/2019/12/happy-holidays-penguin-300x234.png" alt="What’s Happening in Space Policy December 20-31, 2026" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-20-31-2026/">What’s Happening in Space Policy December 20-31, 2026</a></b><br/><br/><sub>SpacePolicyOnline.com, 2026-12-20</sub></td>
+<td width="40%" valign="middle"><a href="https://europeanspaceflight.com/esa-to-launch-european-crew-capsule-call-as-early-as-february-2027/"><img src="https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-to-Launch-European-Crew-Capsule-Call-as-Early-as-February-2027.webp" alt="ESA to Launch European Crew Capsule Call as Early as February 2027" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://europeanspaceflight.com/esa-to-launch-european-crew-capsule-call-as-early-as-february-2027/">ESA to Launch European Crew Capsule Call as Early as February 2027</a></b><br/><br/><sub>European Spaceflight, 2026-12-21</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
