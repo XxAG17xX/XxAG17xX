@@ -135,8 +135,8 @@
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://www.spacescout.info/2026/12/nasa-reflects-on-romans-first-light/"><img src="https://i0.wp.com/www.spacescout.info/wp-content/uploads/2026/12/Screenshot-2026-12-21-231859.png" alt="NASA Reflects on Roman’s First Light" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://www.spacescout.info/2026/12/nasa-reflects-on-romans-first-light/">NASA Reflects on Roman’s First Light</a></b><br/><br/><sub>Space Scout, 2026-12-22</sub></td>
+<td width="40%" valign="middle"><a href="https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/"><img src="https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/1797588719488.jpg?fit=1024%2C575&ssl=1" alt="Italian startup Space Industries maps growth plans for new factory" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/">Italian startup Space Industries maps growth plans for new factory</a></b><br/><br/><sub>SpaceNews, 2026-12-22</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
