@@ -110,33 +110,33 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/19/jpg/epic_1b_20261219004555.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/19/jpg/epic_1b_20261219071601.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/19/jpg/epic_1b_20261219155612.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/19/jpg/epic_1b_20261219222619.jpg" alt="Earth, 2 days ago" width="48%" /></a>
+<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/20/jpg/epic_1b_20261220010436.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/20/jpg/epic_1b_20261220073443.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/20/jpg/epic_1b_20261220161453.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/20/jpg/epic_1b_20261220224501.jpg" alt="Earth, 2 days ago" width="48%" /></a>
 <br/><br/>
 <b>Earth, 2 days ago</b>
 <br/>
-<sub>Full-disc Earth from DSCOVR, 1.38 million km out. 4 frames from 2026-12-19; the latest is centred on 29°S 153°W.</sub>
+<sub>Full-disc Earth from DSCOVR, 1.38 million km out. 4 frames from 2026-12-20; the latest is centred on 29°S 157°W.</sub>
 <br/><br/>
-<sub><i>NASA EPIC aboard DSCOVR, 2026-12-19</i></sub>
+<sub><i>NASA EPIC aboard DSCOVR, 2026-12-20</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="https://images-assets.nasa.gov/image/MAF_20240408_NOLAeclipse01/MAF_20240408_NOLAeclipse01~medium.jpg" alt="Partial Solar Eclipse in New Orleans" width="100%" />
+<img src="https://images-assets.nasa.gov/image/jsc2018e078337/jsc2018e078337~medium.jpg" alt="CCP Astronauts Practice Spacewalking" width="100%" />
 <br/><br/>
-<b>Partial Solar Eclipse in New Orleans</b>
+<b>CCP Astronauts Practice Spacewalking</b>
 <br/>
-<sub>Under mostly overcast skies, the Moon passes in front of the Sun as a partial solar eclipse approaches 85% in New Orleans, home of NASA’s Michoud...</sub>
+<sub>Commercial Crew Astronaut Mike Hopkins practices spacewalking in the Virtual Reality Lab at Johnson Space Center in Houston. The training provides...</sub>
 <br/><br/>
-<sub><i>NASA Image Library, &quot;solar eclipse&quot;</i></sub>
+<sub><i>NASA Image Library, &quot;spacewalk&quot;</i></sub>
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/"><img src="https://www.nasa.gov/wp-content/uploads/2026/12/original-bd5248a0-b286-4945-b85d-57d5fce5cb6e.jpeg" alt="NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/">NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers</a></b><br/><br/><sub>NASA, 2026-12-21</sub></td>
+<td width="40%" valign="middle"><a href="https://www.spacescout.info/2026/12/nasa-reflects-on-romans-first-light/"><img src="https://i0.wp.com/www.spacescout.info/wp-content/uploads/2026/12/Screenshot-2026-12-21-231859.png" alt="NASA Reflects on Roman’s First Light" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://www.spacescout.info/2026/12/nasa-reflects-on-romans-first-light/">NASA Reflects on Roman’s First Light</a></b><br/><br/><sub>Space Scout, 2026-12-22</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
