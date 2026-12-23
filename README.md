@@ -110,33 +110,33 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/20/jpg/epic_1b_20261220010436.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/20/jpg/epic_1b_20261220073443.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/20/jpg/epic_1b_20261220161453.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/20/jpg/epic_1b_20261220224501.jpg" alt="Earth, 2 days ago" width="48%" /></a>
+<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/21/jpg/epic_1b_20261221005515.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/21/jpg/epic_1b_20261221072523.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/21/jpg/epic_1b_20261221160533.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/21/jpg/epic_1b_20261221223540.jpg" alt="Earth, 2 days ago" width="48%" /></a>
 <br/><br/>
 <b>Earth, 2 days ago</b>
 <br/>
-<sub>Full-disc Earth from DSCOVR, 1.38 million km out. 4 frames from 2026-12-20; the latest is centred on 29°S 157°W.</sub>
+<sub>Full-disc Earth from DSCOVR, 1.38 million km out. 4 frames from 2026-12-21; the latest is centred on 29°S 154°W.</sub>
 <br/><br/>
-<sub><i>NASA EPIC aboard DSCOVR, 2026-12-20</i></sub>
+<sub><i>NASA EPIC aboard DSCOVR, 2026-12-21</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="https://images-assets.nasa.gov/image/jsc2018e078337/jsc2018e078337~medium.jpg" alt="CCP Astronauts Practice Spacewalking" width="100%" />
+<img src="https://images-assets.nasa.gov/image/NHQ202606050011/NHQ202606050011~large.jpg" alt="Beyond the Deep Field: Hubble’s Legacy and the Future of Cosmi" width="100%" />
 <br/><br/>
-<b>CCP Astronauts Practice Spacewalking</b>
+<b>Beyond the Deep Field: Hubble’s Legacy and the Future of Cosmi</b>
 <br/>
-<sub>Commercial Crew Astronaut Mike Hopkins practices spacewalking in the Virtual Reality Lab at Johnson Space Center in Houston. The training provides...</sub>
+<sub>Matt Mountain, president of AURA, speaks about the history of the Hubble Space Telescope’s partnerships during an event titled “Beyond the Deep...</sub>
 <br/><br/>
-<sub><i>NASA Image Library, &quot;spacewalk&quot;</i></sub>
+<sub><i>NASA Image Library, &quot;hubble deep field&quot;</i></sub>
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/"><img src="https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/1797588719488.jpg?fit=1024%2C575&ssl=1" alt="Italian startup Space Industries maps growth plans for new factory" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/">Italian startup Space Industries maps growth plans for new factory</a></b><br/><br/><sub>SpaceNews, 2026-12-22</sub></td>
+<td width="40%" valign="middle"><a href="https://europeanspaceflight.com/pld-space-completes-key-miura-5-engine-and-integrated-stage-tests/"><img src="https://europeanspaceflight.com/wp-content/uploads/2026/12/PLD-Space-Completes-Key-MIURA-5-Engine-and-Integrated-Stage-Tests.webp" alt="PLD Space Completes Key MIURA 5 Engine and Integrated Stage Tests" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://europeanspaceflight.com/pld-space-completes-key-miura-5-engine-and-integrated-stage-tests/">PLD Space Completes Key MIURA 5 Engine and Integrated Stage Tests</a></b><br/><br/><sub>European Spaceflight, 2026-12-23</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
