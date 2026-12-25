@@ -110,33 +110,33 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/22/jpg/epic_1b_20261222003634.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/22/jpg/epic_1b_20261222070640.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/22/jpg/epic_1b_20261222154649.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/22/jpg/epic_1b_20261222221656.jpg" alt="Earth, 2 days ago" width="48%" /></a>
+<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/jpg/epic_1b_20261223001751.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/jpg/epic_1b_20261223064759.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/jpg/epic_1b_20261223152807.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/jpg/epic_1b_20261223215815.jpg" alt="Earth, 2 days ago" width="48%" /></a>
 <br/><br/>
 <b>Earth, 2 days ago</b>
 <br/>
-<sub>Full-disc Earth from DSCOVR, 1.38 million km out. 4 frames from 2026-12-22; the latest is centred on 29°S 149°W.</sub>
+<sub>Full-disc Earth from DSCOVR, 1.39 million km out. 4 frames from 2026-12-23; the latest is centred on 29°S 144°W.</sub>
 <br/><br/>
-<sub><i>NASA EPIC aboard DSCOVR, 2026-12-22</i></sub>
+<sub><i>NASA EPIC aboard DSCOVR, 2026-12-23</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="https://images-assets.nasa.gov/image/PIA22228/PIA22228~medium.jpg" alt="InSight on the Surface of Mars" width="100%" />
+<img src="https://images-assets.nasa.gov/image/ARC-1983-AC83-0565-3/ARC-1983-AC83-0565-3~medium.jpg" alt="ARC-1983-AC83-0565-3" width="100%" />
 <br/><br/>
-<b>InSight on the Surface of Mars</b>
+<b>ARC-1983-AC83-0565-3</b>
 <br/>
-<sub>An artist&#x27;s rendition of the InSight lander operating on the surface of Mars. InSight, short for Interior Exploration using Seismic Investigations...</sub>
+<sub>Andromeda Galaxy (ref; P-26394C)</sub>
 <br/><br/>
-<sub><i>NASA Image Library, &quot;mars surface&quot;</i></sub>
+<sub><i>NASA Image Library, &quot;andromeda&quot;</i></sub>
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/"><img src="https://spaceflightnow.com/wp-content/uploads/2026/12/20261224-spacewalkers.jpg" alt="Emergency spacewalk begins to replace failed space station coolant pump" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/">Emergency spacewalk begins to replace failed space station coolant pump</a></b><br/><br/><sub>Spaceflight Now, 2026-12-24</sub></td>
+<td width="40%" valign="middle"><a href="https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg" alt="APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/">APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel</a></b><br/><br/><sub>NASA, 2026-12-25</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
