@@ -135,8 +135,8 @@
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg" alt="APOD: 2026 December 26 – Starry Night by Jean-François Millet" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/">APOD: 2026 December 26 – Starry Night by Jean-François Millet</a></b><br/><br/><sub>NASA, 2026-12-26</sub></td>
+<td width="40%" valign="middle"><a href="https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/"><img src="https://spaceflightnow.com/wp-content/uploads/2026/12/20261223-Falcon-9-scrub.jpg" alt="Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/">Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays</a></b><br/><br/><sub>Spaceflight Now, 2026-12-26</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
