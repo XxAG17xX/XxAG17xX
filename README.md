@@ -110,33 +110,33 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/jpg/epic_1b_20261223001751.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/jpg/epic_1b_20261223064759.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/jpg/epic_1b_20261223152807.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/jpg/epic_1b_20261223215815.jpg" alt="Earth, 2 days ago" width="48%" /></a>
+<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/jpg/epic_1b_20261223001751.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/jpg/epic_1b_20261223064759.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/jpg/epic_1b_20261223152807.jpg" alt="Earth, 3 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/jpg/epic_1b_20261223215815.jpg" alt="Earth, 3 days ago" width="48%" /></a>
 <br/><br/>
-<b>Earth, 2 days ago</b>
+<b>Earth, 3 days ago</b>
 <br/>
 <sub>Full-disc Earth from DSCOVR, 1.39 million km out. 4 frames from 2026-12-23; the latest is centred on 29°S 144°W.</sub>
 <br/><br/>
 <sub><i>NASA EPIC aboard DSCOVR, 2026-12-23</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="https://images-assets.nasa.gov/image/ARC-1983-AC83-0565-3/ARC-1983-AC83-0565-3~medium.jpg" alt="ARC-1983-AC83-0565-3" width="100%" />
+<img src="https://images-assets.nasa.gov/image/PIA15658/PIA15658~medium.jpg" alt="NGC 7293, the Helix Nebula" width="100%" />
 <br/><br/>
-<b>ARC-1983-AC83-0565-3</b>
+<b>NGC 7293, the Helix Nebula</b>
 <br/>
-<sub>Andromeda Galaxy (ref; P-26394C)</sub>
+<sub>NGC 7293, better known as the Helix nebula, displays its ultraviolet glow courtesy of NASA GALEX. The Helix is the nearest example of a planetary...</sub>
 <br/><br/>
-<sub><i>NASA Image Library, &quot;andromeda&quot;</i></sub>
+<sub><i>NASA Image Library, &quot;nebula&quot;</i></sub>
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg" alt="APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/">APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel</a></b><br/><br/><sub>NASA, 2026-12-25</sub></td>
+<td width="40%" valign="middle"><a href="https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg" alt="APOD: 2026 December 26 – Starry Night by Jean-François Millet" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/">APOD: 2026 December 26 – Starry Night by Jean-François Millet</a></b><br/><br/><sub>NASA, 2026-12-26</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
