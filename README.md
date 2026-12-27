@@ -110,33 +110,33 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/jpg/epic_1b_20261223001751.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/jpg/epic_1b_20261223064759.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/jpg/epic_1b_20261223152807.jpg" alt="Earth, 3 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/jpg/epic_1b_20261223215815.jpg" alt="Earth, 3 days ago" width="48%" /></a>
+<a href="https://www.star.nesdis.noaa.gov/GOES/fulldisk.php?sat=G19"><img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263601840_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" />
+<img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263610040_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" />
+<img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263610640_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" />
+<img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263611240_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" /></a>
 <br/><br/>
-<b>Earth, 3 days ago</b>
+<b>Earth today</b>
 <br/>
-<sub>Full-disc Earth from DSCOVR, 1.39 million km out. 4 frames from 2026-12-23; the latest is centred on 29°S 144°W.</sub>
+<sub>The Americas from NOAA&#x27;s GOES-19, 35,786 km up. 4 frames, six hours apart; the latest at 12:40 UTC. City lights show on the night side.</sub>
 <br/><br/>
-<sub><i>NASA EPIC aboard DSCOVR, 2026-12-23</i></sub>
+<sub><i>NOAA GOES-19 GeoColor, 2026-12-27</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="https://images-assets.nasa.gov/image/PIA15658/PIA15658~medium.jpg" alt="NGC 7293, the Helix Nebula" width="100%" />
+<img src="https://images-assets.nasa.gov/image/PIA04629/PIA04629~small.jpg" alt="Galaxy Messier 83" width="100%" />
 <br/><br/>
-<b>NGC 7293, the Helix Nebula</b>
+<b>Galaxy Messier 83</b>
 <br/>
-<sub>NGC 7293, better known as the Helix nebula, displays its ultraviolet glow courtesy of NASA GALEX. The Helix is the nearest example of a planetary...</sub>
+<sub>This image of the spiral galaxy Messier 83 was taken by NASA&#x27;s Galaxy Evolution Explorer on June 7, 2003. Located 15 million light years from Earth...</sub>
 <br/><br/>
-<sub><i>NASA Image Library, &quot;nebula&quot;</i></sub>
+<sub><i>NASA Image Library, &quot;galaxy&quot;</i></sub>
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/"><img src="https://spaceflightnow.com/wp-content/uploads/2026/12/20261223-Falcon-9-scrub.jpg" alt="Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/">Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays</a></b><br/><br/><sub>Spaceflight Now, 2026-12-26</sub></td>
+<td width="40%" valign="middle"><a href="https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg" alt="APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/">APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall</a></b><br/><br/><sub>NASA, 2026-12-27</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
