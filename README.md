@@ -110,33 +110,33 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://www.star.nesdis.noaa.gov/GOES/fulldisk.php?sat=G19"><img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263610000_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" />
-<img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263610600_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" />
-<img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263611200_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" />
-<img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263611800_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" /></a>
+<a href="https://www.star.nesdis.noaa.gov/GOES/fulldisk.php?sat=G19"><img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263612220_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" />
+<img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263620420_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" />
+<img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263621020_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" />
+<img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263621620_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" /></a>
 <br/><br/>
 <b>Earth today</b>
 <br/>
-<sub>The Americas from NOAA&#x27;s GOES-19, 35,786 km up. 4 frames, six hours apart; the latest at 18:00 UTC. City lights show on the night side.</sub>
+<sub>The Americas from NOAA&#x27;s GOES-19, 35,786 km up. 4 frames, six hours apart; the latest at 16:20 UTC. City lights show on the night side.</sub>
 <br/><br/>
-<sub><i>NOAA GOES-19 GeoColor, 2026-12-27</i></sub>
+<sub><i>NOAA GOES-19 GeoColor, 2026-12-28</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="https://images-assets.nasa.gov/image/PIA04629/PIA04629~small.jpg" alt="Galaxy Messier 83" width="100%" />
+<img src="https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001180/GSFC_20171208_Archive_e001180~medium.jpg" alt="GREECE Mission Launching Into Aurora" width="100%" />
 <br/><br/>
-<b>Galaxy Messier 83</b>
+<b>GREECE Mission Launching Into Aurora</b>
 <br/>
-<sub>This image of the spiral galaxy Messier 83 was taken by NASA&#x27;s Galaxy Evolution Explorer on June 7, 2003. Located 15 million light years from Earth...</sub>
+<sub>Caption: A NASA-funded sounding rocket launches into an aurora in the early morning of March 3, 2014, over Venetie, Alaska. The GREECE mission...</sub>
 <br/><br/>
-<sub><i>NASA Image Library, &quot;galaxy&quot;</i></sub>
+<sub><i>NASA Image Library, &quot;aurora&quot;</i></sub>
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-27-2026-january-3-2027/"><img src="https://spacepolicyonline.com/wp-content/uploads/2026/12/eva-4-300x168.jpg" alt="What’s Happening in Space Policy December 27, 2026-January 3, 2027" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-27-2026-january-3-2027/">What’s Happening in Space Policy December 27, 2026-January 3, 2027</a></b><br/><br/><sub>SpacePolicyOnline.com, 2026-12-27</sub></td>
+<td width="40%" valign="middle"><a href="https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/csda/images/Survey%20cover%20and%20Atrain.jpg" alt="From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/">From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data</a></b><br/><br/><sub>NASA, 2026-12-28</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
