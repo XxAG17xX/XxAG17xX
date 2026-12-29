@@ -1,4 +1,4 @@
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Special+Elite&weight=400&size=28&duration=2600&pause=900&color=B3261E&center=true&vCenter=true&width=760&height=56&lines=Hi,+I'm+Kartik+Gupta;%E3%82%AB%E3%83%AB%E3%83%86%E3%82%A3%E3%82%AF%E3%83%BB%E3%82%B0%E3%83%97%E3%82%BF%E3%81%A7%E3%81%99;Computer+Engineering+%40+Trinity+College+Dublin;AWS+%C2%B7+Applied+ML+%C2%B7+Mixed+Reality;I+build+things+that+run+on+their+own" alt="Hi, I'm Kartik Gupta" /></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=400&size=28&duration=2600&pause=900&color=FFB000&center=true&vCenter=true&width=760&height=56&lines=Hi,+I'm+Kartik+Gupta;%E3%82%AB%E3%83%AB%E3%83%86%E3%82%A3%E3%82%AF%E3%83%BB%E3%82%B0%E3%83%97%E3%82%BF%E3%81%A7%E3%81%99;Computer+Engineering+%40+Trinity+College+Dublin;AWS+%C2%B7+Applied+ML+%C2%B7+Mixed+Reality;I+build+things+that+run+on+their+own" alt="Hi, I'm Kartik Gupta" /></p>
 
 ### MAI in Computer Engineering at Trinity College Dublin. I build things that run autonomously and get measured against something real.
 
@@ -77,9 +77,9 @@
 </td></tr>
 </table>
 
-<p align="center"><img src="assets/themes/dossier/divider.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/themes/mission/divider.svg" alt="" width="100%" /></p>
 
-<p align="center"><img src="assets/themes/dossier/patches.svg" alt="Section banner: patches" width="100%" /></p>
+<p align="center"><img src="assets/themes/mission/patches.svg" alt="Section banner: patches" width="100%" /></p>
 
 <p align="center">
 <a href="https://www.credly.com/badges/d9677579-c0e7-49e6-8d7a-544ba7a5303a/public_url"><img src="assets/patches/nasa-open-science-101.png" width="132" alt="NASA Open Science 101 mission patch" /></a>
@@ -87,24 +87,24 @@
 <a href="https://github.com/XxAG17xX/techarena-2026"><img src="assets/patches/techarena-2026.svg" width="132" alt="TechArena 2026 patch: third place in the Dublin final, round ranks 14th, 13th, 1st, 2nd" /></a>
 </p>
 
-<p align="center"><img src="assets/themes/dossier/divider.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/themes/mission/divider.svg" alt="" width="100%" /></p>
 
-<p align="center"><img src="assets/themes/dossier/activity.svg" alt="Section banner: activity" width="100%" /></p>
+<p align="center"><img src="assets/themes/mission/activity.svg" alt="Section banner: activity" width="100%" /></p>
 
-<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=XxAG17xX&hide_border=true&background=D9C49A&stroke=A48C5A&ring=B3261E&fire=B3261E&currStreakNum=1D1A16&sideNums=1D1A16&currStreakLabel=3B3226&sideLabels=3B3226&dates=5A4C32" alt="GitHub streak" /></p>
+<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=XxAG17xX&hide_border=true&background=070604&stroke=3A2A00&ring=FFB000&fire=FF4D2E&currStreakNum=FFB000&sideNums=FFB000&currStreakLabel=FFB000&sideLabels=C98A00&dates=8A5C00" alt="GitHub streak" /></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/3d-dossier.svg" alt="My contributions as a 3D city" width="100%" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/3d-mission.svg" alt="My contributions as a 3D city" width="100%" /></p>
 
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/snake-dossier.svg" />
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/snake-mission.svg" />
 <img src="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/snake-light.svg" alt="Snake eating my contribution graph" width="100%" />
 </picture>
 </p>
 
-<p align="center"><img src="assets/themes/dossier/divider.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/themes/mission/divider.svg" alt="" width="100%" /></p>
 
-<p align="center"><img src="assets/themes/dossier/orbit.svg" alt="Section banner: today in the sky" width="100%" /></p>
+<p align="center"><img src="assets/themes/mission/orbit.svg" alt="Section banner: today in the sky" width="100%" /></p>
 
 <!-- SPACE:START -->
 <table>
@@ -141,41 +141,41 @@
 </table>
 <!-- SPACE:END -->
 
-<p align="center"><img src="assets/themes/dossier/divider.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/themes/mission/divider.svg" alt="" width="100%" /></p>
 
-<p align="center"><img src="assets/themes/dossier/picks.svg" alt="Section banner: daily picks" width="100%" /></p>
+<p align="center"><img src="assets/themes/mission/picks.svg" alt="Section banner: daily picks" width="100%" /></p>
 
 <!-- PICKS:START -->
 <table>
 <tr>
 <td width="25%" valign="top" align="center">
-<a href="https://anilist.co/anime/20464"><img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20464-ooZUyBe4ptp9.png" alt="HAIKYU!!" width="180" height="260" /></a>
+<a href="https://anilist.co/anime/114535"><img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx114535-y3NnjexcqKG1.jpg" alt="To Your Eternity" width="180" height="260" /></a>
 <br/><sub><b>🎬 ANIME</b></sub>
-<br/><b><a href="https://anilist.co/anime/20464">HAIKYU!!</a></b>
-<br/><sub>⭐ 8.3 · 2014 · 25 eps · Sports</sub>
+<br/><b><a href="https://anilist.co/anime/114535">To Your Eternity</a></b>
+<br/><sub>⭐ 8.1 · 2021 · 20 eps · Adventure · Psychological</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<a href="https://anilist.co/manga/204126"><img src="https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b204126-AMUjChT4HgLB.jpg" alt="My Virtual Immortal Path" width="180" height="260" /></a>
-<br/><sub><b>📖 MANHUA</b></sub>
-<br/><b><a href="https://anilist.co/manga/204126">My Virtual Immortal Path</a></b>
-<br/><sub>⭐ 7.2 · 2025 · Action</sub>
+<a href="https://anilist.co/manga/87224"><img src="https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx87224-cXzygUtaRK8s.jpg" alt="Tsukimichi: Moonlit Fantasy" width="180" height="260" /></a>
+<br/><sub><b>📖 NOVEL</b></sub>
+<br/><b><a href="https://anilist.co/manga/87224">Tsukimichi: Moonlit Fantasy</a></b>
+<br/><sub>⭐ 7.8 · 2013 · Action · Adventure</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<a href="https://openlibrary.org/works/OL4278593W"><img src="https://covers.openlibrary.org/b/id/1043553-L.jpg" alt="Musashi" width="180" height="260" /></a>
+<a href="https://openlibrary.org/works/OL18941W"><img src="https://covers.openlibrary.org/b/id/7890578-L.jpg" alt="Fight Club" width="180" height="260" /></a>
 <br/><sub><b>📚 CLASSIC</b></sub>
-<br/><b><a href="https://openlibrary.org/works/OL4278593W">Musashi</a></b>
-<br/><sub>Eiji Yoshikawa · 1936 · ⭐ 8.6</sub>
+<br/><b><a href="https://openlibrary.org/works/OL18941W">Fight Club</a></b>
+<br/><sub>Chuck Palahniuk · 1996 · ⭐ 8.1</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<a href="assets/daily/quote-2026-12-28.svg"><img src="assets/daily/quote-2026-12-28.svg" alt="“You have to be realistic about these things.” — Logen Ninefingers, The First Law" width="180" height="260" /></a>
+<a href="assets/daily/quote-2026-12-29.svg"><img src="assets/daily/quote-2026-12-29.svg" alt="“Hard work is worthless for those that don&#x27;t believe in themselves.” — Naruto Uzumaki, Naruto" width="180" height="260" /></a>
 <br/><sub><b>💬 QUOTE</b></sub>
-<br/><b><a href="assets/daily/quote-2026-12-28.svg">Logen Ninefingers</a></b>
-<br/><sub>The First Law</sub>
+<br/><b><a href="assets/daily/quote-2026-12-29.svg">Naruto Uzumaki</a></b>
+<br/><sub>Naruto</sub>
 </td>
 </tr>
 </table>
 <!-- PICKS:END -->
 
-<p align="center"><img src="assets/themes/dossier/footer.svg" alt="Section banner: end of page" width="100%" /></p>
+<p align="center"><img src="assets/themes/mission/footer.svg" alt="Section banner: end of page" width="100%" /></p>
 
 <!-- © 2026 Kartik Gupta. All rights reserved; see LICENSE. The SPACE and PICKS blocks are machine-written daily. -->
