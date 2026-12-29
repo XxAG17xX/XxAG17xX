@@ -110,33 +110,33 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://www.star.nesdis.noaa.gov/GOES/fulldisk.php?sat=G19"><img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263620450_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" />
-<img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263621050_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" />
-<img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263621650_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" />
-<img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263622250_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" /></a>
+<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/jpg/epic_1b_20261227010436.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/jpg/epic_1b_20261227073443.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/jpg/epic_1b_20261227161452.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/jpg/epic_1b_20261227224459.jpg" alt="Earth, 2 days ago" width="48%" /></a>
 <br/><br/>
-<b>Earth today</b>
+<b>Earth, 2 days ago</b>
 <br/>
-<sub>The Americas from NOAA&#x27;s GOES-19, 35,786 km up. 4 frames, six hours apart; the latest at 22:50 UTC. City lights show on the night side.</sub>
+<sub>Full-disc Earth from DSCOVR, 1.40 million km out. 4 frames from 2026-12-27; the latest is centred on 29°S 153°W.</sub>
 <br/><br/>
-<sub><i>NOAA GOES-19 GeoColor, 2026-12-28</i></sub>
+<sub><i>NASA EPIC aboard DSCOVR, 2026-12-27</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001180/GSFC_20171208_Archive_e001180~medium.jpg" alt="GREECE Mission Launching Into Aurora" width="100%" />
+<img src="https://images-assets.nasa.gov/image/PIA10497/PIA10497~small.jpg" alt="Saturn in Recline" width="100%" />
 <br/><br/>
-<b>GREECE Mission Launching Into Aurora</b>
+<b>Saturn in Recline</b>
 <br/>
-<sub>Caption: A NASA-funded sounding rocket launches into an aurora in the early morning of March 3, 2014, over Venetie, Alaska. The GREECE mission...</sub>
+<sub>Saturn in Recline</sub>
 <br/><br/>
-<sub><i>NASA Image Library, &quot;aurora&quot;</i></sub>
+<sub><i>NASA Image Library, &quot;saturn&quot;</i></sub>
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/"><img src="https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg" alt="NASA, Artemis Accords Partners Build Momentum for Lunar Exploration" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/">NASA, Artemis Accords Partners Build Momentum for Lunar Exploration</a></b><br/><br/><sub>NASA, 2026-12-28</sub></td>
+<td width="40%" valign="middle"><a href="https://europeanspaceflight.com/scotland-reaches-milestone-in-development-of-spaceport-1-launch-facility/"><img src="https://europeanspaceflight.com/wp-content/uploads/2026/12/Scotland-Reaches-Milestone-in-Development-of-Spaceport-1-Launch-Facility.webp" alt="Scotland Reaches Milestone in Development of Spaceport 1 Launch Facility" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://europeanspaceflight.com/scotland-reaches-milestone-in-development-of-spaceport-1-launch-facility/">Scotland Reaches Milestone in Development of Spaceport 1 Launch Facility</a></b><br/><br/><sub>European Spaceflight, 2026-12-29</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
