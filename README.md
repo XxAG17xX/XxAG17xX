@@ -135,8 +135,8 @@
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://europeanspaceflight.com/scotland-reaches-milestone-in-development-of-spaceport-1-launch-facility/"><img src="https://europeanspaceflight.com/wp-content/uploads/2026/12/Scotland-Reaches-Milestone-in-Development-of-Spaceport-1-Launch-Facility.webp" alt="Scotland Reaches Milestone in Development of Spaceport 1 Launch Facility" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://europeanspaceflight.com/scotland-reaches-milestone-in-development-of-spaceport-1-launch-facility/">Scotland Reaches Milestone in Development of Spaceport 1 Launch Facility</a></b><br/><br/><sub>European Spaceflight, 2026-12-29</sub></td>
+<td width="40%" valign="middle"><a href="https://www.spacescout.info/2026/12/sls-for-artemis-iii-heads-to-pad-for-testing/"><img src="https://i0.wp.com/www.spacescout.info/wp-content/uploads/2026/12/nick-wide-vab-scaled.jpg" alt="SLS for Artemis III Heads to Pad for Testing" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://www.spacescout.info/2026/12/sls-for-artemis-iii-heads-to-pad-for-testing/">SLS for Artemis III Heads to Pad for Testing</a></b><br/><br/><sub>Space Scout, 2026-12-29</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
