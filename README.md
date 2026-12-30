@@ -110,33 +110,33 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/jpg/epic_1b_20261227010436.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/jpg/epic_1b_20261227073443.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/jpg/epic_1b_20261227161452.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/jpg/epic_1b_20261227224459.jpg" alt="Earth, 2 days ago" width="48%" /></a>
+<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/28/jpg/epic_1b_20261228005515.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/28/jpg/epic_1b_20261228072523.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/28/jpg/epic_1b_20261228135529.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/28/jpg/epic_1b_20261228202538.jpg" alt="Earth, 2 days ago" width="48%" /></a>
 <br/><br/>
 <b>Earth, 2 days ago</b>
 <br/>
-<sub>Full-disc Earth from DSCOVR, 1.40 million km out. 4 frames from 2026-12-27; the latest is centred on 29°S 153°W.</sub>
+<sub>Full-disc Earth from DSCOVR, 1.40 million km out. 4 frames from 2026-12-28; the latest is centred on 29°S 118°W.</sub>
 <br/><br/>
-<sub><i>NASA EPIC aboard DSCOVR, 2026-12-27</i></sub>
+<sub><i>NASA EPIC aboard DSCOVR, 2026-12-28</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="https://images-assets.nasa.gov/image/PIA10497/PIA10497~small.jpg" alt="Saturn in Recline" width="100%" />
+<img src="https://images-assets.nasa.gov/image/PIA01650/PIA01650~small.jpg" alt="Historic Merger of Storms on Jupiter" width="100%" />
 <br/><br/>
-<b>Saturn in Recline</b>
+<b>Historic Merger of Storms on Jupiter</b>
 <br/>
-<sub>Saturn in Recline</sub>
+<sub>Historic Merger of Storms on Jupiter</sub>
 <br/><br/>
-<sub><i>NASA Image Library, &quot;saturn&quot;</i></sub>
+<sub><i>NASA Image Library, &quot;jupiter&quot;</i></sub>
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://www.spacescout.info/2026/12/sls-for-artemis-iii-heads-to-pad-for-testing/"><img src="https://i0.wp.com/www.spacescout.info/wp-content/uploads/2026/12/nick-wide-vab-scaled.jpg" alt="SLS for Artemis III Heads to Pad for Testing" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://www.spacescout.info/2026/12/sls-for-artemis-iii-heads-to-pad-for-testing/">SLS for Artemis III Heads to Pad for Testing</a></b><br/><br/><sub>Space Scout, 2026-12-29</sub></td>
+<td width="40%" valign="middle"><a href="https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/"><img src="https://europeanspaceflight.com/wp-content/uploads/2026/12/UK-Government-Offers-No-Assurances-That-Its-Access-to-Starshield-Wont-Be-Restricted.webp" alt="UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/">UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted</a></b><br/><br/><sub>European Spaceflight, 2026-12-30</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
