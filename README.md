@@ -135,8 +135,8 @@
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/"><img src="https://europeanspaceflight.com/wp-content/uploads/2026/12/UK-Government-Offers-No-Assurances-That-Its-Access-to-Starshield-Wont-Be-Restricted.webp" alt="UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/">UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted</a></b><br/><br/><sub>European Spaceflight, 2026-12-30</sub></td>
+<td width="40%" valign="middle"><a href="https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"><img src="https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg" alt="NASA’s Artemis III Short Stack Tanking Test Countdown Explained" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/">NASA’s Artemis III Short Stack Tanking Test Countdown Explained</a></b><br/><br/><sub>NASA, 2026-12-30</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
