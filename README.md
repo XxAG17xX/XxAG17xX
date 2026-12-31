@@ -161,6 +161,12 @@
 <br/><sub>⭐ 7.9 · 2022 · Action</sub>
 </td>
 <td width="25%" valign="top" align="center">
+<a href="https://openlibrary.org/works/OL46125W"><img src="https://covers.openlibrary.org/b/id/14612610-L.jpg" alt="Foundation" width="180" height="260" /></a>
+<br/><sub><b>📚 SCI-FI</b></sub>
+<br/><b><a href="https://openlibrary.org/works/OL46125W">Foundation</a></b>
+<br/><sub>Isaac Asimov · 1951 · ⭐ 8.2</sub>
+</td>
+<td width="25%" valign="top" align="center">
 <a href="assets/daily/quote-2026-12-31.svg"><img src="assets/daily/quote-2026-12-31.svg" alt="“We are a way for the cosmos to know itself.” — Carl Sagan, Cosmos" width="180" height="260" /></a>
 <br/><sub><b>💬 QUOTE</b></sub>
 <br/><b><a href="assets/daily/quote-2026-12-31.svg">Carl Sagan</a></b>
