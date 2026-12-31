@@ -110,33 +110,33 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/28/jpg/epic_1b_20261228005515.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/28/jpg/epic_1b_20261228072523.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/28/jpg/epic_1b_20261228135529.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/28/jpg/epic_1b_20261228202538.jpg" alt="Earth, 2 days ago" width="48%" /></a>
+<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/29/jpg/epic_1b_20261229003633.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/29/jpg/epic_1b_20261229070641.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/29/jpg/epic_1b_20261229154651.jpg" alt="Earth, 2 days ago" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/29/jpg/epic_1b_20261229221659.jpg" alt="Earth, 2 days ago" width="48%" /></a>
 <br/><br/>
 <b>Earth, 2 days ago</b>
 <br/>
-<sub>Full-disc Earth from DSCOVR, 1.40 million km out. 4 frames from 2026-12-28; the latest is centred on 29°S 118°W.</sub>
+<sub>Full-disc Earth from DSCOVR, 1.40 million km out. 4 frames from 2026-12-29; the latest is centred on 29°S 145°W.</sub>
 <br/><br/>
-<sub><i>NASA EPIC aboard DSCOVR, 2026-12-28</i></sub>
+<sub><i>NASA EPIC aboard DSCOVR, 2026-12-29</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="https://images-assets.nasa.gov/image/PIA01650/PIA01650~small.jpg" alt="Historic Merger of Storms on Jupiter" width="100%" />
+<img src="https://images-assets.nasa.gov/image/PIA06908/PIA06908~medium.jpg" alt="Kepler Supernova Remnant: A View from Chandra X-Ray Observatory" width="100%" />
 <br/><br/>
-<b>Historic Merger of Storms on Jupiter</b>
+<b>Kepler Supernova Remnant: A View from Chandra X-Ray Observatory</b>
 <br/>
-<sub>Historic Merger of Storms on Jupiter</sub>
+<sub>The images indicate that the bubble of gas that makes up the supernova remnant appears different in various types of light. Chandra reveals the...</sub>
 <br/><br/>
-<sub><i>NASA Image Library, &quot;jupiter&quot;</i></sub>
+<sub><i>NASA Image Library, &quot;supernova remnant&quot;</i></sub>
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"><img src="https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg" alt="NASA’s Artemis III Short Stack Tanking Test Countdown Explained" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/">NASA’s Artemis III Short Stack Tanking Test Countdown Explained</a></b><br/><br/><sub>NASA, 2026-12-30</sub></td>
+<td width="40%" valign="middle"><a href="https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/"><img src="https://europeanspaceflight.com/wp-content/uploads/2026/12/Czech-Satellite-Turns-to-Vega-C-After-Planned-Falcon-9-Flight-Falls-Through.webp" alt="Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/">Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through</a></b><br/><br/><sub>European Spaceflight, 2026-12-31</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
