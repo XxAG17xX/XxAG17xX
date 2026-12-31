@@ -135,8 +135,8 @@
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/"><img src="https://europeanspaceflight.com/wp-content/uploads/2026/12/Czech-Satellite-Turns-to-Vega-C-After-Planned-Falcon-9-Flight-Falls-Through.webp" alt="Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/">Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through</a></b><br/><br/><sub>European Spaceflight, 2026-12-31</sub></td>
+<td width="40%" valign="middle"><a href="https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/Quadrantid%20fireball_New%20Mexico_20200103_Mike%20Lewinski%20via%20Flickr_CC%20BY.jpg" alt="What’s Up: January 2027 Skywatching Tips from NASA" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/">What’s Up: January 2027 Skywatching Tips from NASA</a></b><br/><br/><sub>NASA, 2026-12-31</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
