@@ -110,33 +110,33 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/29/jpg/epic_1b_20261229003633.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/29/jpg/epic_1b_20261229070641.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/29/jpg/epic_1b_20261229154651.jpg" alt="Earth, 2 days ago" width="48%" />
-<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/29/jpg/epic_1b_20261229221659.jpg" alt="Earth, 2 days ago" width="48%" /></a>
+<a href="https://www.star.nesdis.noaa.gov/GOES/fulldisk.php?sat=G19"><img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263652030_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" />
+<img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20270010230_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" />
+<img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20270010830_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" />
+<img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20270011430_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" /></a>
 <br/><br/>
-<b>Earth, 2 days ago</b>
+<b>Earth today</b>
 <br/>
-<sub>Full-disc Earth from DSCOVR, 1.40 million km out. 4 frames from 2026-12-29; the latest is centred on 29°S 145°W.</sub>
+<sub>The Americas from NOAA&#x27;s GOES-19, 35,786 km up. 4 frames, six hours apart; the latest at 14:30 UTC. City lights show on the night side.</sub>
 <br/><br/>
-<sub><i>NASA EPIC aboard DSCOVR, 2026-12-29</i></sub>
+<sub><i>NOAA GOES-19 GeoColor, 2027-01-01</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
-<img src="https://images-assets.nasa.gov/image/PIA06908/PIA06908~medium.jpg" alt="Kepler Supernova Remnant: A View from Chandra X-Ray Observatory" width="100%" />
+<img src="https://images-assets.nasa.gov/image/PIA04634/PIA04634~small.jpg" alt="Galaxy NGC5474" width="100%" />
 <br/><br/>
-<b>Kepler Supernova Remnant: A View from Chandra X-Ray Observatory</b>
+<b>Galaxy NGC5474</b>
 <br/>
-<sub>The images indicate that the bubble of gas that makes up the supernova remnant appears different in various types of light. Chandra reveals the...</sub>
+<sub>NASA Galaxy Evolution Explorer took this ultraviolet color image of the galaxy NGC5474 on June 7, 2003. NGC5474 is located 20 million light-years...</sub>
 <br/><br/>
-<sub><i>NASA Image Library, &quot;supernova remnant&quot;</i></sub>
+<sub><i>NASA Image Library, &quot;galaxy&quot;</i></sub>
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="40%" valign="middle"><a href="https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"><img src="https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/Quadrantid%20fireball_New%20Mexico_20200103_Mike%20Lewinski%20via%20Flickr_CC%20BY.jpg" alt="What’s Up: January 2027 Skywatching Tips from NASA" width="100%" /></a></td>
-<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/">What’s Up: January 2027 Skywatching Tips from NASA</a></b><br/><br/><sub>NASA, 2026-12-31</sub></td>
+<td width="40%" valign="middle"><a href="https://europeanspaceflight.com/italian-regulator-resumes-review-of-iceyes-e2-billion-avio-takeover-bid/"><img src="https://europeanspaceflight.com/wp-content/uploads/2026/12/Italian-Regulator-Resumes-Review-of-ICEYEs-2-Billion-Euro-Avio-Takeover-Bid.webp" alt="Italian Regulator Resumes Review of ICEYE’s €2 Billion Avio Takeover Bid" width="100%" /></a></td>
+<td valign="middle">📰 <b>Today in spaceflight</b><br/><br/><b><a href="https://europeanspaceflight.com/italian-regulator-resumes-review-of-iceyes-e2-billion-avio-takeover-bid/">Italian Regulator Resumes Review of ICEYE’s €2 Billion Avio Takeover Bid</a></b><br/><br/><sub>European Spaceflight, 2027-01-01</sub></td>
 </tr>
 </table>
 <!-- SPACE:END -->
