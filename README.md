@@ -1,4 +1,4 @@
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Inter+Tight&weight=900&size=28&duration=2600&pause=900&color=E3000F&center=true&vCenter=true&width=760&height=56&lines=Hi,+I'm+Kartik+Gupta;%E3%82%AB%E3%83%AB%E3%83%86%E3%82%A3%E3%82%AF%E3%83%BB%E3%82%B0%E3%83%97%E3%82%BF%E3%81%A7%E3%81%99;Computer+Engineering+%40+Trinity+College+Dublin;AWS+%C2%B7+Applied+ML+%C2%B7+Mixed+Reality;I+build+things+that+run+on+their+own" alt="Hi, I'm Kartik Gupta" /></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=B612&weight=700&size=28&duration=2600&pause=900&color=00E5FF&center=true&vCenter=true&width=760&height=56&lines=Hi,+I'm+Kartik+Gupta;%E3%82%AB%E3%83%AB%E3%83%86%E3%82%A3%E3%82%AF%E3%83%BB%E3%82%B0%E3%83%97%E3%82%BF%E3%81%A7%E3%81%99;Computer+Engineering+%40+Trinity+College+Dublin;AWS+%C2%B7+Applied+ML+%C2%B7+Mixed+Reality;I+build+things+that+run+on+their+own" alt="Hi, I'm Kartik Gupta" /></p>
 
 ### MAI in Computer Engineering at Trinity College Dublin. I build things that run autonomously and get measured against something real.
 
@@ -77,9 +77,9 @@
 </td></tr>
 </table>
 
-<p align="center"><img src="assets/themes/swiss/divider.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/themes/cockpit/divider.svg" alt="" width="100%" /></p>
 
-<p align="center"><img src="assets/themes/swiss/patches.svg" alt="Section banner: patches" width="100%" /></p>
+<p align="center"><img src="assets/themes/cockpit/patches.svg" alt="Section banner: patches" width="100%" /></p>
 
 <p align="center">
 <a href="https://www.credly.com/badges/d9677579-c0e7-49e6-8d7a-544ba7a5303a/public_url"><img src="assets/patches/nasa-open-science-101.png" width="132" alt="NASA Open Science 101 mission patch" /></a>
@@ -87,24 +87,24 @@
 <a href="https://github.com/XxAG17xX/techarena-2026"><img src="assets/patches/techarena-2026.svg" width="132" alt="TechArena 2026 patch: third place in the Dublin final, round ranks 14th, 13th, 1st, 2nd" /></a>
 </p>
 
-<p align="center"><img src="assets/themes/swiss/divider.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/themes/cockpit/divider.svg" alt="" width="100%" /></p>
 
-<p align="center"><img src="assets/themes/swiss/activity.svg" alt="Section banner: activity" width="100%" /></p>
+<p align="center"><img src="assets/themes/cockpit/activity.svg" alt="Section banner: activity" width="100%" /></p>
 
-<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=XxAG17xX&hide_border=true&background=F2EFE8&stroke=D9D4C8&ring=E3000F&fire=E3000F&currStreakNum=111111&sideNums=111111&currStreakLabel=111111&sideLabels=111111&dates=555555" alt="GitHub streak" /></p>
+<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=XxAG17xX&hide_border=true&background=05070A&stroke=1D2530&ring=00E5FF&fire=FF3DF2&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=36FF8F&sideLabels=36FF8F&dates=9AA4B1" alt="GitHub streak" /></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/3d-swiss.svg" alt="My contributions as a 3D city" width="100%" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/3d-cockpit.svg" alt="My contributions as a 3D city" width="100%" /></p>
 
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/snake-swiss.svg" />
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/snake-cockpit.svg" />
 <img src="https://raw.githubusercontent.com/XxAG17xX/XxAG17xX/output/snake-light.svg" alt="Snake eating my contribution graph" width="100%" />
 </picture>
 </p>
 
-<p align="center"><img src="assets/themes/swiss/divider.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/themes/cockpit/divider.svg" alt="" width="100%" /></p>
 
-<p align="center"><img src="assets/themes/swiss/orbit.svg" alt="Section banner: today in the sky" width="100%" /></p>
+<p align="center"><img src="assets/themes/cockpit/orbit.svg" alt="Section banner: today in the sky" width="100%" /></p>
 
 <!-- SPACE:START -->
 <table>
@@ -141,41 +141,41 @@
 </table>
 <!-- SPACE:END -->
 
-<p align="center"><img src="assets/themes/swiss/divider.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/themes/cockpit/divider.svg" alt="" width="100%" /></p>
 
-<p align="center"><img src="assets/themes/swiss/picks.svg" alt="Section banner: daily picks" width="100%" /></p>
+<p align="center"><img src="assets/themes/cockpit/picks.svg" alt="Section banner: daily picks" width="100%" /></p>
 
 <!-- PICKS:START -->
 <table>
 <tr>
 <td width="25%" valign="top" align="center">
-<a href="https://anilist.co/anime/117193"><img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx117193-E75BlZmDh1aB.jpg" alt="My Hero Academia Season 5" width="180" height="260" /></a>
+<a href="https://anilist.co/anime/164"><img src="https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx164-ySuGzCWVw2cL.jpg" alt="Princess Mononoke" width="180" height="260" /></a>
 <br/><sub><b>🎬 ANIME</b></sub>
-<br/><b><a href="https://anilist.co/anime/117193">My Hero Academia Season 5</a></b>
-<br/><sub>⭐ 7.3 · 2021 · 25 eps · Action · Adventure</sub>
+<br/><b><a href="https://anilist.co/anime/164">Princess Mononoke</a></b>
+<br/><sub>⭐ 8.5 · 1997 · 1 ep · Action · Adventure</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<a href="https://anilist.co/manga/153513"><img src="https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx153513-dzG6p5H2wrN2.jpg" alt="Tyrant of the Tower Defense Game" width="180" height="260" /></a>
-<br/><sub><b>📖 MANHWA</b></sub>
-<br/><b><a href="https://anilist.co/manga/153513">Tyrant of the Tower Defense Game</a></b>
-<br/><sub>⭐ 7.9 · 2022 · Action</sub>
+<a href="https://anilist.co/manga/170179"><img src="https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx170179-tltfzxbaXADk.jpg" alt="Honkai Impact 3rd: Second Eruption" width="180" height="260" /></a>
+<br/><sub><b>📖 MANHUA</b></sub>
+<br/><b><a href="https://anilist.co/manga/170179">Honkai Impact 3rd: Second Eruption</a></b>
+<br/><sub>⭐ 8.1 · 2019 · 66 chs · Action · Sci-Fi</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<a href="https://openlibrary.org/works/OL46125W"><img src="https://covers.openlibrary.org/b/id/14612610-L.jpg" alt="Foundation" width="180" height="260" /></a>
-<br/><sub><b>📚 SCI-FI</b></sub>
-<br/><b><a href="https://openlibrary.org/works/OL46125W">Foundation</a></b>
-<br/><sub>Isaac Asimov · 1951 · ⭐ 8.2</sub>
+<a href="https://openlibrary.org/works/OL2577482W"><img src="https://covers.openlibrary.org/b/id/7360819-L.jpg" alt="The Last Wish" width="180" height="260" /></a>
+<br/><sub><b>📚 FANTASY</b></sub>
+<br/><b><a href="https://openlibrary.org/works/OL2577482W">The Last Wish</a></b>
+<br/><sub>Andrzej Sapkowski · 1993 · ⭐ 8.2</sub>
 </td>
 <td width="25%" valign="top" align="center">
-<a href="assets/daily/quote-2026-12-31.svg"><img src="assets/daily/quote-2026-12-31.svg" alt="“We are a way for the cosmos to know itself.” — Carl Sagan, Cosmos" width="180" height="260" /></a>
+<a href="assets/daily/quote-2027-01-01.svg"><img src="assets/daily/quote-2027-01-01.svg" alt="“Because it has no legs, only wings, thus it has no choice but to fly.” — Fang Yuan, Reverend Insanity" width="180" height="260" /></a>
 <br/><sub><b>💬 QUOTE</b></sub>
-<br/><b><a href="assets/daily/quote-2026-12-31.svg">Carl Sagan</a></b>
-<br/><sub>Cosmos</sub>
+<br/><b><a href="assets/daily/quote-2027-01-01.svg">Fang Yuan</a></b>
+<br/><sub>Reverend Insanity</sub>
 </td>
 </tr>
 </table>
 <!-- PICKS:END -->
 
-<p align="center"><img src="assets/themes/swiss/footer.svg" alt="Section banner: end of page" width="100%" /></p>
+<p align="center"><img src="assets/themes/cockpit/footer.svg" alt="Section banner: end of page" width="100%" /></p>
 
 <!-- © 2026 Kartik Gupta. All rights reserved; see LICENSE. The SPACE and PICKS blocks are machine-written daily. -->
