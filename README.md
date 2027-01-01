@@ -110,16 +110,16 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://www.star.nesdis.noaa.gov/GOES/fulldisk.php?sat=G19"><img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20263652030_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" />
-<img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20270010230_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" />
-<img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20270010830_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" />
-<img src="https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/20270011430_GOES19-ABI-FD-GEOCOLOR-678x678.jpg" alt="Earth today" width="48%" /></a>
+<a href="https://epic.gsfc.nasa.gov/"><img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/31/jpg/epic_1b_20261231000830.jpg" alt="Earth yesterday" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/31/jpg/epic_1b_20261231063837.jpg" alt="Earth yesterday" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/31/jpg/epic_1b_20261231130844.jpg" alt="Earth yesterday" width="48%" />
+<img src="https://epic.gsfc.nasa.gov/archive/natural/2026/12/31/jpg/epic_1b_20261231193852.jpg" alt="Earth yesterday" width="48%" /></a>
 <br/><br/>
-<b>Earth today</b>
+<b>Earth yesterday</b>
 <br/>
-<sub>The Americas from NOAA&#x27;s GOES-19, 35,786 km up. 4 frames, six hours apart; the latest at 14:30 UTC. City lights show on the night side.</sub>
+<sub>Full-disc Earth from DSCOVR, 1.41 million km out. 4 frames from 2026-12-31; the latest is centred on 29°S 105°W.</sub>
 <br/><br/>
-<sub><i>NOAA GOES-19 GeoColor, 2027-01-01</i></sub>
+<sub><i>NASA EPIC aboard DSCOVR, 2026-12-31</i></sub>
 </td>
 <td width="50%" valign="top" align="center">
 <img src="https://images-assets.nasa.gov/image/PIA04634/PIA04634~small.jpg" alt="Galaxy NGC5474" width="100%" />
